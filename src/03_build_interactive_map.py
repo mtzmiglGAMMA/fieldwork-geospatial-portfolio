@@ -247,6 +247,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           <label class="check-row"><input type="checkbox" id="toggle-grid" checked /> Cuadrícula agregada 0.5° × 0.5°</label>
           <label class="check-row"><input type="checkbox" id="toggle-states" checked /> Límites estatales (Natural Earth)</label>
           <label class="check-row"><input type="checkbox" id="toggle-choropleth" /> Coroplético por entidad federativa</label>
+          <label class="check-row"><input type="checkbox" id="toggle-basemap" checked /> Mapa base (OpenStreetMap)</label>
         </div>
 
         <div class="control-group">
@@ -404,8 +405,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     }
 
     const map = L.map("map", { center: [22.8, -102.0], zoom: 5, minZoom: 4, maxZoom: 10 });
-    L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
-      attribution: "&copy; OpenStreetMap contributors &copy; CARTO | Boundaries: Natural Earth"
+    const osmLayer = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: "&copy; OpenStreetMap contributors | Boundaries: Natural Earth (Public Domain)",
+      opacity: 0.72
     }).addTo(map);
     L.control.scale({ metric: true, imperial: false, position: "bottomleft" }).addTo(map);
 
@@ -433,6 +435,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     }
 
     function renderLayers() {
+      const showBase = document.getElementById("toggle-basemap").checked;
+      if (showBase && !map.hasLayer(osmLayer)) osmLayer.addTo(map);
+      if (!showBase && map.hasLayer(osmLayer)) map.removeLayer(osmLayer);
+
       if (statesLayer) map.removeLayer(statesLayer);
       if (gridLayer) map.removeLayer(gridLayer);
 
@@ -535,7 +541,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         renderLayers();
       });
     });
-    ["toggle-grid", "toggle-states", "toggle-choropleth"].forEach(id => {
+    ["toggle-grid", "toggle-states", "toggle-choropleth", "toggle-basemap"].forEach(id => {
       document.getElementById(id).addEventListener("change", renderLayers);
     });
 
