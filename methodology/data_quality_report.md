@@ -23,20 +23,20 @@ Se respaldó íntegra la versión inicial de Prompt 3 (`22` archivos) con manifi
 
 | Código | Hoja y Fila(s) | Hallazgo en Fuente Original | Tratamiento en Datos Derivados | Impacto Estadístico |
 | :---: | :--- | :--- | :--- | :--- |
-| **INC-01** | `Bios y Agro`, fila `67` | Registro en Jalisco/Tomatlán con latitud por encima de `23°N` (inconsistencia geográfica severa respecto a Jalisco). | **Excluido** de la cartografía limpia sin inventar la coordenada correcta. | `204 → 203` registros válidos (`122 → 121` en *Bios y Agro*). |
-| **INC-02** | `Bios y Agro`, fila `102` | Entidad capturada como `Querétaro` para localidad `Holbox` (coordenadas en Quintana Roo). | Normalizado a **`Quintana Roo`** en datos derivados. | `Bios y Agro`: `7` estados reales (no `8`). |
-| **INC-03** | `CUCBA`, filas `16–19` | `4` registros en `Balleza` atribuidos a `Durango` (geográficamente Chihuahua). | Normalizados a **`Chihuahua`** en datos derivados. | Chihuahua `+4`, Durango `-4`. |
-| **INC-04** | `CUCBA`, filas `42, 55, 72, 77` | `4` registros con `Morelia` en la columna de entidad federativa (incl. municipio Hidalgo / Los Azufres). | Normalizados a **`Michoacán`** en datos derivados. | Michoacán = `4` registros válidos. |
-| **INC-05** | `CUCBA`, fila `59` | Ortografía `San Luís Potosí` (tilde indebida). | Normalizado a **`San Luis Potosí`**. | Consistencia nominal en `22` estados. |
-| **INC-06** | `CUCBA`, filas `69` y `79` | Fila `69`: municipio vacío (Chiapas). Fila `79`: localidad vacía (Jalisco, Tecalitlán). | Preservados como **`NA`** sin imputar valores. | `0` localidades ni municipios inventados. |
+| **INC-01** | `Estudios ambientales`, fila `67` | Registro en Jalisco/Tomatlán con latitud por encima de `23°N` (inconsistencia geográfica severa respecto a Jalisco). | **Excluido** de la cartografía limpia sin inventar la coordenada correcta. | `204 → 203` registros válidos (`122 → 121` en *Estudios ambientales*). |
+| **INC-02** | `Estudios ambientales`, fila `102` | Entidad capturada como `Querétaro` para localidad `Holbox` (coordenadas en Quintana Roo). | Normalizado a **`Quintana Roo`** en datos derivados. | *Estudios ambientales*: `7` estados reales (no `8`). |
+| **INC-03** | `Actividad académica`, filas `16–19` | `4` registros en `Balleza` atribuidos a `Durango` (geográficamente Chihuahua). | Normalizados a **`Chihuahua`** en datos derivados. | Chihuahua `+4`, Durango `-4`. |
+| **INC-04** | `Actividad académica`, filas `42, 55, 72, 77` | `4` registros con `Morelia` en la columna de entidad federativa (incl. municipio Hidalgo / Los Azufres). | Normalizados a **`Michoacán`** en datos derivados. | Michoacán = `4` registros válidos. |
+| **INC-05** | `Actividad académica`, fila `59` | Ortografía `San Luís Potosí` (tilde indebida). | Normalizado a **`San Luis Potosí`**. | Consistencia nominal en `22` estados. |
+| **INC-06** | `Actividad académica`, filas `69` y `79` | Fila `69`: municipio vacío (Chiapas). Fila `79`: localidad vacía (Jalisco, Tecalitlán). | Preservados como **`NA`** sin imputar valores. | `0` localidades ni municipios inventados. |
 
-*(Observación complementaria registrada sin alterar la regla de las 6 incidencias: la fila `15` de CUCBA menciona "Hidalgo del Parral" capturado en Durango; se deja constancia para revisión futura del candidato con libreta de campo.)*
+*(Observación complementaria registrada sin alterar la regla de las 6 incidencias: la fila `15` de Actividad académica menciona "Hidalgo del Parral" capturado en Durango; se deja constancia para revisión futura del candidato con libreta de campo.)*
 
 ---
 
 ## 3. Análisis de Sensibilidad por Deduplicación Exacta (`204 → 196` / `203 → 195`)
 
-* **Grupos idénticos en `CUCBA`:** `6` grupos (`8` filas adicionales por repetición exacta). **En `Bios y Agro`:** `0` filas duplicadas exactas.
+* **Grupos idénticos en *Actividad académica*:** `6` grupos (`8` filas adicionales por repetición exacta). **En *Estudios ambientales*:** `0` filas duplicadas exactas.
 * **Efecto espacial:** Las **`79` celdas** y **`22` estados** permanecen **100% activos**. Únicamente **`5` celdas** ajustan su frecuencia:
 
 | Celda `0.5° × 0.5°` | Entidad(es) | Serie A (Original) | Serie B (Deduplicación Exacta) | Δ |

@@ -3,9 +3,9 @@
     "generated_on": "2026-12-27",
     "working_crs": "EPSG:4326 (supuesto WGS84; datum original no declarado en fuente)",
     "total_rows_original": 204,
-    "rows_bios_y_agro": 122,
-    "rows_cucba": 82,
-    "unique_project_labels_bios_y_agro": 99,
+    "rows_estudios_ambientales": 122,
+    "rows_actividad_academica": 82,
+    "unique_project_labels_estudios_ambientales": 99,
     "valid_coords_original": 203,
     "excluded_outliers": 1,
     "exact_duplicate_groups": 6,
@@ -16,8 +16,8 @@
     "inc_03_balleza_fixed": 4,
     "inc_04_morelia_fixed": 4,
     "inc_05_slp_fixed": 1,
-    "inc_06_missing_municipio_cucba": 1,
-    "inc_06_missing_localidad_cucba": 1,
+    "inc_06_missing_municipio_academica": 1,
+    "inc_06_missing_localidad_academica": 1,
     "max_dms_dd_diff_deg": 0.0
   },
   "grid_stats": {
@@ -42,8 +42,8 @@
     "cells_mixed": 8
   },
   "states_covered": 22,
-  "states_bios_y_agro": 7,
-  "states_cucba": 19,
+  "states_estudios_ambientales": 7,
+  "states_actividad_academica": 19,
   "dedup_cell_comparison": [
     {
       "Cell_ID": "MX_26.5N_106.5W",

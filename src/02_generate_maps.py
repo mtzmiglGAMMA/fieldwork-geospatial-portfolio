@@ -50,7 +50,7 @@ FREQ_COLORS = {
 
 CAT_COLORS = {
     "Estudios ambientales": "#1d4ed8",
-    "Actividades académicas": "#0f766e",
+    "Actividad académica": "#0f766e",
     "Mixta": "#7c3aed",
 }
 
@@ -186,8 +186,8 @@ def build_map_01_coverage(grid_gj: dict, states_gj: dict, summary: dict, out_pat
 
     gs = summary["grid_stats"]
     handles = [
-        mpatches.Patch(facecolor=CAT_COLORS["Estudios ambientales"], edgecolor="#0f172a", label=f"Estudios ambientales — Bios y Agro ({gs['cells_env_only']} celdas)"),
-        mpatches.Patch(facecolor=CAT_COLORS["Actividades académicas"], edgecolor="#0f172a", label=f"Actividades académicas — CUCBA ({gs['cells_acad_only']} celdas)"),
+        mpatches.Patch(facecolor=CAT_COLORS["Estudios ambientales"], edgecolor="#0f172a", label=f"Estudios ambientales ({gs['cells_env_only']} celdas)"),
+        mpatches.Patch(facecolor=CAT_COLORS["Actividad académica"], edgecolor="#0f172a", label=f"Actividad académica ({gs['cells_acad_only']} celdas)"),
         mpatches.Patch(facecolor=CAT_COLORS["Mixta"], edgecolor="#0f172a", label=f"Cobertura mixta: ambos orígenes ({gs['cells_mixed']} celdas)"),
     ]
     ax.legend(handles=handles, title="Origen de los registros (celda 0.5° × 0.5°)", loc="lower left", bbox_to_anchor=(0.01, 0.13), frameon=True, facecolor="white", edgecolor="#cbd5e1", fontsize=8, title_fontsize=8.5)
@@ -290,8 +290,8 @@ def build_map_03_states(state_df: pd.DataFrame, states_gj: dict, summary: dict, 
     # Right panel: Top 12 states stacked bar (Environmental vs Academic)
     top12 = state_df.head(12).iloc[::-1]
     y = np.arange(len(top12))
-    ax_bar.barh(y, top12["Estudios_Ambientales_BiosAgro"], color=CAT_COLORS["Estudios ambientales"], label="Estudios ambientales (Bios y Agro)", height=0.68)
-    ax_bar.barh(y, top12["Actividades_Academicas_CUCBA"], left=top12["Estudios_Ambientales_BiosAgro"], color=CAT_COLORS["Actividades académicas"], label="Actividades académicas (CUCBA)", height=0.68)
+    ax_bar.barh(y, top12["Estudios_Ambientales"], color=CAT_COLORS["Estudios ambientales"], label="Estudios ambientales", height=0.68)
+    ax_bar.barh(y, top12["Actividad_Academica"], left=top12["Estudios_Ambientales"], color=CAT_COLORS["Actividad académica"], label="Actividad académica", height=0.68)
     for idx, (_, r) in enumerate(top12.iterrows()):
         tot = int(r["Total_Registros_Original"])
         ax_bar.text(tot + 1.4, idx, f"{tot} ({int(r['Celdas_05deg_Cubiertas'])} cel.)", va="center", fontsize=7.6, color=SLATE, fontweight="bold")
@@ -306,7 +306,7 @@ def build_map_03_states(state_df: pd.DataFrame, states_gj: dict, summary: dict, 
     ax_bar.legend(loc="lower right", fontsize=7.4, frameon=True, facecolor="white")
 
     fig.suptitle("Mapa 3. Cobertura Territorial por Entidad Federativa tras Normalización Geográfica QA/QC", fontsize=12, fontweight="bold", color=NAVY, y=0.965)
-    fig.text(0.5, 0.915, f"22 entidades federativas normalizadas ({summary['states_bios_y_agro']} en Bios y Agro | {summary['states_cucba']} en CUCBA) | Correcciones: Holbox→Q. Roo, Balleza→Chih., Morelia→Mich., SLP", ha="center", fontsize=8.6, color=SLATE)
+    fig.text(0.5, 0.915, f"22 entidades federativas normalizadas ({summary['states_estudios_ambientales']} en Estudios ambientales | {summary['states_actividad_academica']} en Actividad académica) | Correcciones: Holbox→Q. Roo, Balleza→Chih., Morelia→Mich., SLP", ha="center", fontsize=8.4, color=SLATE)
     add_footer(fig, "Totales estatales calculados exclusivamente sobre los 203 registros con coordenadas válidas (excluido el outlier latitudinal fila 67 en Jalisco).", gen_date)
     plt.subplots_adjust(left=0.05, right=0.97, top=0.86, bottom=0.11)
     fig.savefig(out_path, dpi=300)
@@ -328,14 +328,14 @@ def build_map_04_activity_types(grid_gj: dict, states_gj: dict, act_df: pd.DataF
     draw_grid_cells(ax_env, grid_gj, lambda p: FREQ_COLORS[classify_local(p["ambiental"])] if p["ambiental"] > 0 else None, lw=0.45)
     add_north_arrow(ax_env, x=0.94, y=0.86)
     add_scale_bar(ax_env)
-    ax_env.set_title("A. Estudios ambientales — Bios y Agro\n(n = 121 válidos | 31 celdas | 7 estados)", fontsize=8.8, fontweight="bold", color=NAVY, pad=5)
+    ax_env.set_title("A. Estudios ambientales\n(n = 121 válidos | 31 celdas | 7 estados)", fontsize=8.8, fontweight="bold", color=NAVY, pad=5)
 
     # Top-right: Academic records cells
     draw_mexico_basemap(ax_aca, states_gj)
     draw_grid_cells(ax_aca, grid_gj, lambda p: FREQ_COLORS[classify_local(p["academico"])] if p["academico"] > 0 else None, lw=0.45)
     add_north_arrow(ax_aca, x=0.94, y=0.86)
     add_scale_bar(ax_aca)
-    ax_aca.set_title("B. Actividades académicas — CUCBA\n(n = 82 válidos | 56 celdas | 19 estados)", fontsize=8.8, fontweight="bold", color=NAVY, pad=5)
+    ax_aca.set_title("B. Actividad académica\n(n = 82 válidos | 56 celdas | 19 estados)", fontsize=8.8, fontweight="bold", color=NAVY, pad=5)
 
     handles = [mpatches.Patch(facecolor=FREQ_COLORS[k], edgecolor="#0f172a", label=f"{k} reg.") for k in FREQ_ORDER]
     ax_aca.legend(handles=handles, title="Frecuencia / celda", loc="lower left", bbox_to_anchor=(0.01, 0.14), frameon=True, facecolor="white", fontsize=6.8, title_fontsize=7.2, ncol=2)
@@ -350,7 +350,7 @@ def build_map_04_activity_types(grid_gj: dict, states_gj: dict, act_df: pd.DataF
     }
     act_sorted = act_df.sort_values("Registros_Original_Validos", ascending=True)
     y = np.arange(len(act_sorted))
-    colors = [CAT_COLORS["Estudios ambientales"] if h == "Bios y Agro" else CAT_COLORS["Actividades académicas"] for h in act_sorted["Origen_Hoja"]]
+    colors = [CAT_COLORS["Estudios ambientales"] if h == "Estudios ambientales" else CAT_COLORS["Actividad académica"] for h in act_sorted["Categoria_Origen"]]
     ax_bar.barh(y, act_sorted["Registros_Original_Validos"], color=colors, height=0.68)
     for i, (_, r) in enumerate(act_sorted.iterrows()):
         v = int(r["Registros_Original_Validos"])
@@ -361,13 +361,18 @@ def build_map_04_activity_types(grid_gj: dict, states_gj: dict, act_df: pd.DataF
     ax_bar.set_yticklabels(labels_clean, fontsize=8.0, color=SLATE)
     ax_bar.set_xlim(0, 74)
     ax_bar.set_xlabel("Número de registros válidos (n = 203; sin confundir con clientes o proyectos únicos)", fontsize=8.3, color=SLATE)
-    ax_bar.set_title("C. Desglose por tipo de actividad registrada (hojas Bios y Agro y CUCBA)", fontsize=9.5, fontweight="bold", color=NAVY, pad=6)
+    ax_bar.set_title("C. Desglose por tipo de actividad (Estudios ambientales y Actividad académica)", fontsize=9.5, fontweight="bold", color=NAVY, pad=6)
     ax_bar.grid(axis="x", linestyle=":", alpha=0.5)
     ax_bar.spines["top"].set_visible(False)
     ax_bar.spines["right"].set_visible(False)
+    bar_handles = [
+        mpatches.Patch(facecolor=CAT_COLORS["Estudios ambientales"], label="Estudios ambientales"),
+        mpatches.Patch(facecolor=CAT_COLORS["Actividad académica"], label="Actividad académica"),
+    ]
+    ax_bar.legend(handles=bar_handles, loc="lower right", fontsize=7.8, frameon=True, facecolor="white")
 
     fig.suptitle("Mapa 4. Distribución Geográfica y Tipológica por Origen y Tipo de Actividad", fontsize=12, fontweight="bold", color=NAVY, y=0.975)
-    add_footer(fig, "Las etiquetas corresponden a categorías públicas de trámites ambientales y actividades académicas. En Bios y Agro, 122 filas corresponden a 99 denominaciones de proyecto/localidad (no a 122 proyectos independientes).", gen_date)
+    add_footer(fig, "Las etiquetas corresponden a categorías públicas de trámites ambientales y actividad académica. En Estudios ambientales, 122 filas corresponden a 99 denominaciones de sitio (no a 122 proyectos independientes).", gen_date)
     ax_env.set_position([0.055, 0.50, 0.42, 0.37])
     ax_aca.set_position([0.545, 0.50, 0.42, 0.37])
     ax_bar.set_position([0.33, 0.11, 0.63, 0.31])
@@ -413,7 +418,7 @@ def build_map_05_dedup(grid_gj: dict, states_gj: dict, summary: dict, out_path: 
         mpatches.Patch(facecolor="#ea580c", edgecolor="#111827", label="Reducción de −2 registros (1 celda: Chihuahua)"),
         mpatches.Patch(facecolor="#dc2626", edgecolor="#111827", label="Reducción de −3 registros (1 celda: Chih./Dgo.)"),
     ]
-    ax_map.legend(handles=handles, title="Efecto de deduplicación exacta (8 filas en CUCBA)", loc="lower left", bbox_to_anchor=(0.01, 0.14), frameon=True, facecolor="white", edgecolor="#cbd5e1", fontsize=7.4, title_fontsize=7.9)
+    ax_map.legend(handles=handles, title="Efecto de deduplicación exacta (8 filas en Actividad académica)", loc="lower left", bbox_to_anchor=(0.01, 0.14), frameon=True, facecolor="white", edgecolor="#cbd5e1", fontsize=7.2, title_fontsize=7.6)
     ax_map.set_title("Localización de las 5 celdas con diferencia (0 celdas desaparecen)", fontsize=9.8, fontweight="bold", color=NAVY, pad=8)
 
     # Right panel: Grouped bar chart of the 5 affected cells (Original vs Deduplicated)
@@ -443,7 +448,7 @@ def build_map_05_dedup(grid_gj: dict, states_gj: dict, summary: dict, out_path: 
         "Resumen de sensibilidad (sin pérdida de cobertura):\n"
         "• A. Originales: 204 filas → 203 válidas (79 celdas)\n"
         "• B. Deduplicación exacta: 196 filas → 195 válidas (79 celdas)\n"
-        "• 6 grupos idénticos (8 filas extra), todos en CUCBA; 0 en Bios y Agro\n"
+        "• 6 grupos idénticos (8 filas extra) en Actividad académica; 0 en Estudios ambientales\n"
         "• Nota: No presupone error (fuente sin fechas ni ID de voucher)"
     )
     ax_cmp.text(

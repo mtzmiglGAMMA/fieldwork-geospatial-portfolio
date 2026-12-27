@@ -63,8 +63,8 @@ class TestGeospatialPortfolioPipeline(unittest.TestCase):
         if self.source_xlsx is None:
             self.skipTest("Local source Excel not present (expected outside public repo).")
         df, summary = mod_audit.load_and_audit(self.source_xlsx)
-        self.assertEqual(summary["rows_bios_y_agro"], 122)
-        self.assertEqual(summary["rows_cucba"], 82)
+        self.assertEqual(summary["rows_estudios_ambientales"], 122)
+        self.assertEqual(summary["rows_actividad_academica"], 82)
         self.assertEqual(summary["total_rows_original"], 204)
         self.assertEqual(len(df), 204)
 
@@ -83,11 +83,11 @@ class TestGeospatialPortfolioPipeline(unittest.TestCase):
         df, summary = mod_audit.load_and_audit(self.source_xlsx)
         self.assertEqual(summary["excluded_outliers"], 1)
         self.assertEqual(summary["valid_coords_original"], 203)
-        self.assertEqual(summary["inc_06_missing_municipio_cucba"], 1)
-        self.assertEqual(summary["inc_06_missing_localidad_cucba"], 1)
-        # Verify row 69 & 79 in CUCBA remain NA
-        r69 = df[(df["hoja_fuente"] == "CUCBA") & (df["fila_excel"] == 69)].iloc[0]
-        r79 = df[(df["hoja_fuente"] == "CUCBA") & (df["fila_excel"] == 79)].iloc[0]
+        self.assertEqual(summary["inc_06_missing_municipio_academica"], 1)
+        self.assertEqual(summary["inc_06_missing_localidad_academica"], 1)
+        # Verify row 69 & 79 in Academic Activity sheet remain NA
+        r69 = df[(df["hoja_fuente"] == mod_audit.CAT_ACAD) & (df["fila_excel"] == 69)].iloc[0]
+        r79 = df[(df["hoja_fuente"] == mod_audit.CAT_ACAD) & (df["fila_excel"] == 79)].iloc[0]
         self.assertTrue(pd.isna(r69["municipio_raw"]))
         self.assertTrue(pd.isna(r79["localidad_raw"]))
 

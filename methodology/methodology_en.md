@@ -4,8 +4,8 @@
 
 The pipeline processes a single local workbook (`Participaciones Trabajo de Campo Academico y Laboral.xlsx`, kept strictly outside the public repository) containing two worksheets:
 
-* **`Bios y Agro` (`122` records):** environmental study records linked to `99` project/site labels. Several names repeat across different permitting study types on the same site; therefore, `122` records must **not** be interpreted as `122` independent projects, clients, or contracts.
-* **`CUCBA` (`82` records):** academic and field activity records (botanical collections, herbarium visits, scientific summer programs, and lab work).
+* ***Estudios ambientales* (`122` records):** environmental study records linked to `99` site labels. Several names repeat across different permitting study types on the same site; therefore, `122` records must **not** be interpreted as `122` independent projects, clients, or contracts.
+* ***Actividad académica* (`82` records):** academic and field activity records (botanical collections, herbarium visits, scientific summer programs, and lab work).
 * **Original total:** `204` rows. The source Excel workbook is never modified and is excluded from Git via `.gitignore`.
 
 ## 2. Spatial Reference System and Coordinate Cross-Check
@@ -16,12 +16,12 @@ The pipeline processes a single local workbook (`Participaciones Trabajo de Camp
 
 ## 3. Geographic QA/QC Corrections (Derived Data Only)
 
-1. **INC-01 (Latitudinal outlier excluded):** `Bios y Agro` row `67` (Jalisco/Tomatlán recorded above `23°N`) is excluded from clean cartography without inventing a replacement coordinate (`204 → 203` valid records).
-2. **INC-02 (Holbox):** `Bios y Agro` row `102` normalized from `Querétaro` to **`Quintana Roo`**.
-3. **INC-03 (Balleza):** Four `CUCBA` rows (`16–19`) normalized from `Durango` to **`Chihuahua`**.
-4. **INC-04 (Morelia):** Four `CUCBA` rows (`42`, `55`, `72`, `77`) normalized from `Morelia` to **`Michoacán`**.
-5. **INC-05 (Spelling):** `San Luís Potosí` normalized to **`San Luis Potosí`** (`CUCBA` row `59`).
-6. **INC-06 (Missing fields):** `CUCBA` row `69` (empty municipality) and row `79` (empty locality) preserved explicitly as `NA`.
+1. **INC-01 (Latitudinal outlier excluded):** *Estudios ambientales* row `67` (Jalisco/Tomatlán recorded above `23°N`) is excluded from clean cartography without inventing a replacement coordinate (`204 → 203` valid records).
+2. **INC-02 (Holbox):** *Estudios ambientales* row `102` normalized from `Querétaro` to **`Quintana Roo`**.
+3. **INC-03 (Balleza):** Four *Actividad académica* rows (`16–19`) normalized from `Durango` to **`Chihuahua`**.
+4. **INC-04 (Morelia):** Four *Actividad académica* rows (`42`, `55`, `72`, `77`) normalized from `Morelia` to **`Michoacán`**.
+5. **INC-05 (Spelling):** `San Luís Potosí` normalized to **`San Luis Potosí`** (*Actividad académica* row `59`).
+6. **INC-06 (Missing fields):** *Actividad académica* row `69` (empty municipality) and row `79` (empty locality) preserved explicitly as `NA`.
 
 ## 4. `0.5° × 0.5°` Geographic Grid & Consistent Frequency Classification
 
@@ -31,7 +31,7 @@ The pipeline processes a single local workbook (`Participaciones Trabajo de Camp
 
 ## 5. Exact-Row Deduplication Sensitivity Analysis
 
-Six groups of identical rows (**`8` extra rows**) exist in `CUCBA` (`0` in `Bios y Agro`). Because the workbook lacks dates or voucher IDs, identical rows are not assumed to be errors; both statistical views are published transparently:
+Six groups of identical rows (**`8` extra rows**) exist in *Actividad académica* (`0` in *Estudios ambientales*). Because the workbook lacks dates or voucher IDs, identical rows are not assumed to be errors; both statistical views are published transparently:
 
 * **Series A (Original records):** `204` rows → `203` valid coordinates → **`79` cells**, `22` states.
 * **Series B (Exact-row deduplication):** `196` rows → `195` valid coordinates → **`79` cells**, `22` states (only `5` northern cells in Chihuahua, Durango, and Sonora change counts by `-1` to `-3`; zero cells disappear).

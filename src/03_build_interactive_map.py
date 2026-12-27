@@ -172,11 +172,11 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       <div class="bilingual-intro">
         <div class="intro-box">
           <strong>English — Executive Overview</strong>
-          Reproducible, privacy-hardened spatial portfolio summarizing 204 georeferenced fieldwork records (203 valid coordinates across 79 0.5° × 0.5° cells and 22 Mexican states) from environmental consulting studies (<em>Bios y Agro</em>) and academic botanical research (<em>CUCBA</em>). All outputs use aggregated grids with zero exact coordinates or client names.
+          Reproducible, privacy-hardened spatial portfolio summarizing 204 georeferenced fieldwork records (203 valid coordinates across 79 0.5° × 0.5° cells and 22 Mexican states) grouped into <em>Estudios ambientales</em> (environmental studies) and <em>Actividad académica</em> (academic fieldwork). All outputs use aggregated grids with zero exact coordinates or client names.
         </div>
         <div class="intro-box">
           <strong>Español — Resumen Ejecutivo</strong>
-          Portafolio geoespacial reproducible y anonimizado que sintetiza 204 registros georreferenciados de actividades de campo (203 coordenadas válidas en 79 celdas de 0.5° × 0.5° y 22 entidades federativas), diferenciando registros de estudios ambientales (<em>Bios y Agro</em>) y actividades académicas (<em>CUCBA</em>), sin exponer coordenadas exactas ni nombres privados.
+          Portafolio geoespacial reproducible y anonimizado que sintetiza 204 registros georreferenciados de actividades de campo (203 coordenadas válidas en 79 celdas de 0.5° × 0.5° y 22 entidades federativas), diferenciando <em>Estudios ambientales</em> y <em>Actividad académica</em>, sin exponer coordenadas exactas ni nombres privados.
         </div>
       </div>
     </div>
@@ -192,17 +192,17 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       <div class="kpi-card">
         <div class="kpi-val" id="kpi-cells">79</div>
         <div class="kpi-label">Celdas 0.5° × 0.5° / Grid cells</div>
-        <div class="kpi-sub">23 ambientales · 48 académicas · 8 mixtas</div>
+        <div class="kpi-sub">23 Estudios ambientales · 48 Actividad académica · 8 mixtas</div>
       </div>
       <div class="kpi-card">
         <div class="kpi-val">22 / 32</div>
         <div class="kpi-label">Entidades federativas / States</div>
-        <div class="kpi-sub">7 en Bios y Agro · 19 en CUCBA</div>
+        <div class="kpi-sub">7 en Estudios ambientales · 19 en Actividad académica</div>
       </div>
       <div class="kpi-card">
         <div class="kpi-val">195</div>
         <div class="kpi-label">Sensibilidad deduplicada / Deduplicated</div>
-        <div class="kpi-sub">196 filas (−8 exactas en CUCBA; 79 celdas)</div>
+        <div class="kpi-sub">196 filas (−8 exactas en Actividad académica; 79 celdas)</div>
       </div>
       <div class="kpi-card">
         <div class="kpi-val">0</div>
@@ -236,8 +236,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           <label class="group-title">3. Filtro por categoría / Category Filter</label>
           <div class="btn-stack">
             <button class="ctrl-btn active" data-cat="ALL">Todas las celdas / All cells (79)</button>
-            <button class="ctrl-btn" data-cat="ENV">Estudios ambientales — Bios y Agro (31)</button>
-            <button class="ctrl-btn" data-cat="ACAD">Actividades académicas — CUCBA (56)</button>
+            <button class="ctrl-btn" data-cat="ENV">Estudios ambientales (31)</button>
+            <button class="ctrl-btn" data-cat="ACAD">Actividad académica (56)</button>
             <button class="ctrl-btn" data-cat="MIXED">Solo cobertura mixta / Mixed only (8)</button>
           </div>
         </div>
@@ -271,7 +271,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <section class="content-section" id="state-summary">
       <h2>Cobertura por Entidad Federativa / State-Level Aggregated Summary (22 / 32 States)</h2>
       <p style="font-size:0.88rem;color:var(--muted);">
-        Conteos estrictamente agregados sobre los 203 registros con coordenadas válidas tras la normalización geográfica QA/QC (Serie A: original; Serie B: análisis de sensibilidad tras deduplicación exacta de 8 filas en CUCBA). Los registros de <em>Bios y Agro</em> representan registros de estudios ambientales asociados a 99 denominaciones de proyecto/localidad, no 122 proyectos independientes.
+        Conteos estrictamente agregados sobre los 203 registros con coordenadas válidas tras la normalización geográfica QA/QC (Serie A: original; Serie B: análisis de sensibilidad tras deduplicación exacta de 8 filas en Actividad académica). Los registros de <em>Estudios ambientales</em> representan trámites/estudios asociados a 99 denominaciones de sitio, no 122 proyectos independientes.
       </p>
       <div class="table-wrap">
         <table id="states-table">
@@ -279,8 +279,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             <tr>
               <th>Entidad Federativa</th>
               <th class="num">Total Original (A)</th>
-              <th class="num">Estudios Ambientales (Bios y Agro)</th>
-              <th class="num">Actividades Académicas (CUCBA)</th>
+              <th class="num">Estudios ambientales</th>
+              <th class="num">Actividad académica</th>
               <th class="num">Total Deduplicado (B)</th>
               <th class="num">Δ Dedup.</th>
               <th class="num">Celdas 0.5°</th>
@@ -305,15 +305,15 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         <div class="method-card">
           <h3>2. Geographic QA/QC Corrections (Derived Data Only)</h3>
           <ul>
-            <li><strong>INC-01 (Outlier excluded):</strong> Row 67 in <em>Bios y Agro</em> (Jalisco/Tomatlán recorded above 23°N) is excluded from clean maps without inventing a coordinate (204 → 203 valid).</li>
+            <li><strong>INC-01 (Outlier excluded):</strong> Row 67 in <em>Estudios ambientales</em> (Jalisco/Tomatlán recorded above 23°N) is excluded from clean maps without inventing a coordinate (204 → 203 valid).</li>
             <li><strong>INC-02 to INC-05 (State normalization):</strong> Holbox (row 102) Querétaro → <em>Quintana Roo</em>; 4 Balleza rows Durango → <em>Chihuahua</em>; 4 Morelia rows → <em>Michoacán</em>; <em>San Luís Potosí</em> → <em>San Luis Potosí</em>.</li>
-            <li><strong>INC-06 (Missing fields):</strong> CUCBA row 69 (missing municipality) and row 79 (missing locality) are retained as <code>NA</code> without imputation.</li>
+            <li><strong>INC-06 (Missing fields):</strong> Row 69 (missing municipality) and row 79 (missing locality) in <em>Actividad académica</em> are retained as <code>NA</code> without imputation.</li>
           </ul>
         </div>
         <div class="method-card">
           <h3>3. Exact-Row Deduplication Sensitivity</h3>
           <ul>
-            <li>Six groups of identical rows (<strong>8 extra rows</strong>) occur in <em>CUCBA</em> (0 exact duplicates in <em>Bios y Agro</em>).</li>
+            <li>Six groups of identical rows (<strong>8 extra rows</strong>) occur in <em>Actividad académica</em> (0 exact duplicates in <em>Estudios ambientales</em>).</li>
             <li>Both series are reported side by side: <strong>A. Original = 204 rows (203 valid)</strong> and <strong>B. Exact-row deduplication = 196 rows (195 valid)</strong>.</li>
             <li>All <strong>79 cells</strong> and <strong>22 states</strong> remain active in Series B; only 5 northern cells adjust counts (Chihuahua, Durango, Sonora). Identical rows are not presumed to be errors because the source lacks voucher IDs or dates.</li>
           </ul>
@@ -343,7 +343,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     const STATE_ROWS = __STATE_ROWS_JSON__;
 
     const FREQ_COLORS = { "1–2": "#c7e9b4", "3–4": "#7fcdbb", "5–7": "#41b6c4", "8–15": "#2c7fb8", "16+": "#1d3557" };
-    const CAT_COLORS = { "Estudios ambientales": "#1d4ed8", "Actividades académicas": "#0f766e", "Mixta": "#7c3aed" };
+    const CAT_COLORS = { "Estudios ambientales": "#1d4ed8", "Actividad académica": "#0f766e", "Mixta": "#7c3aed" };
 
     const stateLookup = {};
     STATE_ROWS.forEach(r => { stateLookup[r.Estado] = r; });
@@ -418,8 +418,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       const box = document.getElementById("legend-box");
       if (activeMode === "category") {
         box.innerHTML = `
-          <div class="legend-item"><span class="swatch" style="background:#1d4ed8"></span> Estudios ambientales — Bios y Agro</div>
-          <div class="legend-item"><span class="swatch" style="background:#0f766e"></span> Actividades académicas — CUCBA</div>
+          <div class="legend-item"><span class="swatch" style="background:#1d4ed8"></span> Estudios ambientales</div>
+          <div class="legend-item"><span class="swatch" style="background:#0f766e"></span> Actividad académica</div>
           <div class="legend-item"><span class="swatch" style="background:#7c3aed"></span> Cobertura mixta (ambos orígenes)</div>`;
       } else if (activeMode === "density") {
         box.innerHTML = ["1–2","3–4","5–7","8–15","16+"].map(k =>
@@ -454,7 +454,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
               if (!rec) {
                 bar.innerHTML = `<strong>Entidad federativa:</strong> ${est} — Sin registros en la base auditada.`;
               } else {
-                bar.innerHTML = `<strong>Entidad federativa: ${est}</strong> | Original (A): <strong>${rec.Total_Registros_Original}</strong> (Bios y Agro: ${rec.Estudios_Ambientales_BiosAgro}, CUCBA: ${rec.Actividades_Academicas_CUCBA}) | Deduplicado (B): <strong>${rec.Total_Registros_Deduplicado}</strong> (Δ: −${rec.Delta_Deduplicacion}) | Celdas 0.5°: <strong>${rec.Celdas_05deg_Cubiertas}</strong>`;
+                bar.innerHTML = `<strong>Entidad federativa: ${est}</strong> | Original (A): <strong>${rec.Total_Registros_Original}</strong> (Estudios ambientales: ${rec.Estudios_Ambientales}, Actividad académica: ${rec.Actividad_Academica}) | Deduplicado (B): <strong>${rec.Total_Registros_Deduplicado}</strong> (Δ: −${rec.Delta_Deduplicacion}) | Celdas 0.5°: <strong>${rec.Celdas_05deg_Cubiertas}</strong>`;
               }
             });
           }
@@ -482,15 +482,15 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                 <strong>Estados:</strong> ${p.estados}<br/>
                 <strong>Origen:</strong> ${p.categoria}<br/>
                 <strong>Total Original (A):</strong> ${p.total} (Clase: ${p.clase_frec})<br/>
-                &nbsp;&nbsp;• Estudios ambientales (Bios y Agro): ${p.ambiental}<br/>
-                &nbsp;&nbsp;• Actividades académicas (CUCBA): ${p.academico}<br/>
+                &nbsp;&nbsp;• Estudios ambientales: ${p.ambiental}<br/>
+                &nbsp;&nbsp;• Actividad académica: ${p.academico}<br/>
                 <strong>Total Deduplicado (B):</strong> ${p.total_dedup} (Δ: −${p.delta_dedup})<br/>
                 <span style="color:#64748b;font-size:11px;">Cuadrícula agregada 0.5° × 0.5° (sin coordenadas exactas)</span>
               </div>`;
             layer.bindPopup(popupHtml);
             layer.on("click", () => {
               document.getElementById("selection-bar").innerHTML =
-                `<strong>Celda ${p.cell_id}</strong> (${p.estados}) — <strong>${p.categoria}</strong> | Serie A: <strong>${p.total}</strong> (Ambiental: ${p.ambiental}, Académico: ${p.academico}) | Serie B (dedup.): <strong>${p.total_dedup}</strong> (Δ: −${p.delta_dedup}) | Clase de frecuencia: <strong>${p.clase_frec}</strong>`;
+                `<strong>Celda ${p.cell_id}</strong> (${p.estados}) — <strong>${p.categoria}</strong> | Serie A: <strong>${p.total}</strong> (Estudios ambientales: ${p.ambiental}, Actividad académica: ${p.academico}) | Serie B (dedup.): <strong>${p.total_dedup}</strong> (Δ: −${p.delta_dedup}) | Clase de frecuencia: <strong>${p.clase_frec}</strong>`;
             });
           }
         }).addTo(map);
@@ -508,8 +508,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       tr.innerHTML = `
         <td><strong>${r.Estado}</strong></td>
         <td class="num">${r.Total_Registros_Original}</td>
-        <td class="num">${r.Estudios_Ambientales_BiosAgro}</td>
-        <td class="num">${r.Actividades_Academicas_CUCBA}</td>
+        <td class="num">${r.Estudios_Ambientales}</td>
+        <td class="num">${r.Actividad_Academica}</td>
         <td class="num">${r.Total_Registros_Deduplicado}</td>
         <td class="num">${deltaBadge}</td>
         <td class="num">${r.Celdas_05deg_Cubiertas}</td>`;

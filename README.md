@@ -26,16 +26,16 @@ El repositorio demuestra competencias verificables en control de calidad geoespa
 
 ## 3. Alcance Territorial
 
-* **Entidades federativas cubiertas:** **`22` de `32`** estados de México (`7` estados en registros de estudios ambientales *Bios y Agro* y `19` estados en registros de actividades académicas *CUCBA*, con traslape territorial en `4` entidades).
-* **Cuadrícula geográfica activa:** **`79` celdas** de `0.5° × 0.5°` (`23` exclusivamente de estudios ambientales, `48` exclusivamente académicas y `8` de cobertura mixta).
+* **Entidades federativas cubiertas:** **`22` de `32`** estados de México (`7` estados en *Estudios ambientales* y `19` estados en *Actividad académica*, con traslape territorial en `4` entidades).
+* **Cuadrícula geográfica activa:** **`79` celdas** de `0.5° × 0.5°` (`23` exclusivamente de *Estudios ambientales*, `48` exclusivamente de *Actividad académica* y `8` de cobertura mixta).
 * **Principales concentraciones:** Jalisco (`115` registros válidos en `23` celdas), Nayarit (`16` registros en `7` celdas), Chihuahua (`15` originales / `9` deduplicados en `7` celdas) y Durango (`9` originales / `8` deduplicados en `7` celdas).
 
 ## 4. Características de los Datos
 
 Los datos derivados provienen de un libro local externo al repositorio (`204` filas en dos hojas):
 
-* **Registros de estudios ambientales de la hoja `Bios y Agro` (`122` filas originales; `121` válidas):** corresponden a `99` denominaciones de proyecto/localidad asociadas a distintos tipos de trámite ambiental (MIA, DTU-CUSTF, ETJ, seguimiento de condicionantes, modificaciones, exenciones y estudios de daños). **No** equivalen a `122` proyectos independientes, clientes ni contratos.
-* **Registros de actividades académicas y de campo de la hoja `CUCBA` (`82` filas originales; `74` tras deduplicación exacta):** colectas botánicas, consultas de herbarios, veranos científicos y trabajo de laboratorio.
+* **Estudios ambientales (`122` filas originales; `121` válidas):** corresponden a `99` denominaciones de sitio asociadas a distintos tipos de trámite ambiental (MIA, DTU-CUSTF, ETJ, seguimiento de condicionantes, modificaciones, exenciones y estudios de daños). **No** equivalen a `122` proyectos independientes, clientes ni contratos.
+* **Actividad académica (`82` filas originales; `74` tras deduplicación exacta):** colectas botánicas, consultas de herbarios, veranos científicos y trabajo de laboratorio.
 * **Archivo de ejemplo:** [data/examples/synthetic_sample.csv](data/examples/synthetic_sample.csv) ilustra el esquema con datos 100% sintéticos.
 
 ## 5. Metodología Geoespacial
@@ -51,15 +51,15 @@ Se aplicaron y documentaron seis reglas de control de calidad únicamente sobre 
 
 | Incidencia | Hallazgo | Tratamiento Aplicado |
 | :---: | :--- | :--- |
-| **INC-01** | Fila `67` (*Bios y Agro*): Jalisco/Tomatlán capturado por encima de `23°N` (inconsistencia geográfica). | Excluida de la cartografía limpia sin inventar coordenada (`204 → 203` válidas). |
-| **INC-02** | Fila `102` (*Bios y Agro*): `Holbox` atribuido a `Querétaro`. | Normalizado a **`Quintana Roo`**. |
-| **INC-03** | Filas `16–19` (*CUCBA*): `4` registros en `Balleza` atribuidos a `Durango`. | Normalizados a **`Chihuahua`**. |
-| **INC-04** | Filas `42, 55, 72, 77` (*CUCBA*): `Morelia` en columna de estado. | Normalizados a **`Michoacán`**. |
-| **INC-05** | Fila `59` (*CUCBA*): ortografía `San Luís Potosí`. | Normalizado a **`San Luis Potosí`**. |
-| **INC-06** | Filas `69` (municipio vacío) y `79` (localidad vacía) en *CUCBA*. | Conservados como `NA` sin imputar valores. |
+| **INC-01** | Fila `67` (*Estudios ambientales*): Jalisco/Tomatlán capturado por encima de `23°N` (inconsistencia geográfica). | Excluida de la cartografía limpia sin inventar coordenada (`204 → 203` válidas). |
+| **INC-02** | Fila `102` (*Estudios ambientales*): `Holbox` atribuido a `Querétaro`. | Normalizado a **`Quintana Roo`**. |
+| **INC-03** | Filas `16–19` (*Actividad académica*): `4` registros en `Balleza` atribuidos a `Durango`. | Normalizados a **`Chihuahua`**. |
+| **INC-04** | Filas `42, 55, 72, 77` (*Actividad académica*): `Morelia` en columna de estado. | Normalizados a **`Michoacán`**. |
+| **INC-05** | Fila `59` (*Actividad académica*): ortografía `San Luís Potosí`. | Normalizado a **`San Luis Potosí`**. |
+| **INC-06** | Filas `69` (municipio vacío) y `79` (localidad vacía) en *Actividad académica*. | Conservados como `NA` sin imputar valores. |
 
 * **Validación GMS vs. grados decimales:** diferencia máxima verificada de **`0.0°`** en las 204 filas.
-* **Sensibilidad por deduplicación exacta:** `6` grupos de filas idénticas en *CUCBA* (`8` filas extra; `0` en *Bios y Agro*). Serie A: `204` filas (`203` válidas, `79` celdas). Serie B (deduplicación exacta de filas): `196` filas (`195` válidas, `79` celdas; solo `5` celdas del norte reducen su frecuencia sin perder cobertura).
+* **Sensibilidad por deduplicación exacta:** `6` grupos de filas idénticas en *Actividad académica* (`8` filas extra; `0` en *Estudios ambientales*). Serie A: `204` filas (`203` válidas, `79` celdas). Serie B (deduplicación exacta de filas): `196` filas (`195` válidas, `79` celdas; solo `5` celdas del norte reducen su frecuencia sin perder cobertura).
 
 ## 7. Herramientas Utilizadas
 
@@ -116,8 +116,8 @@ Consulte instrucciones detalladas para Windows (incluyendo entorno Python de QGI
 
 * **Sin dimensión temporal:** el archivo original carece de columna de fechas o años; no se asignan años individuales ni se incluye un mapa temporal en la serie principal.
 * **Datum no declarado en origen:** `EPSG:4326` (WGS84) se documenta como supuesto de trabajo.
-* **Duplicados exactos sin voucher:** las `8` filas repetidas en *CUCBA* no pueden clasificarse concluyentemente como errores ni como visitas distintas sin identificadores de colecta o fecha.
-* **Interpretación de registros:** los conteos de *Bios y Agro* reflejan filas de estudios/trámites registrados, no proyectos únicos ni contratos firmados.
+* **Duplicados exactos sin voucher:** las `8` filas repetidas en *Actividad académica* no pueden clasificarse concluyentemente como errores ni como visitas distintas sin identificadores de colecta o fecha.
+* **Interpretación de registros:** los conteos de *Estudios ambientales* reflejan filas de estudios/trámites registrados, no proyectos únicos ni contratos firmados.
 
 ## 12. Privacidad y Tratamiento de Datos
 

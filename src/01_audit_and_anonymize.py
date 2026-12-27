@@ -32,12 +32,12 @@ import pandas as pd
 FREQ_BINS = [0, 2, 4, 7, 15, 1000]
 FREQ_LABELS = ["1–2", "3–4", "5–7", "8–15", "16+"]
 
-SHEET_ENVIRONMENTAL = "Bios y Agro"
-SHEET_ACADEMIC = "CUCBA"
+SHEET_ENV_IDX = 0
+SHEET_ACAD_IDX = 1
 
-CAT_ENV = "Registros de estudios ambientales (Bios y Agro)"
-CAT_ACAD = "Registros de actividades académicas y de campo (CUCBA)"
-CAT_MIXED = "Mixta (Estudios ambientales + Actividades académicas)"
+CAT_ENV = "Estudios ambientales"
+CAT_ACAD = "Actividad académica"
+CAT_MIXED = "Mixta (Estudios ambientales + Actividad académica)"
 
 
 def classify_frequency(n: int) -> str:
@@ -62,15 +62,15 @@ def normalize_state(estado: Any, municipio: Any, hoja: str) -> tuple[str, str]:
     mun = "" if pd.isna(municipio) else str(municipio).strip()
 
     # Incidence 2: Holbox captured under Querétaro -> Quintana Roo
-    if hoja == SHEET_ENVIRONMENTAL and est == "Querétaro" and mun.lower() == "holbox":
+    if hoja == CAT_ENV and est == "Querétaro" and mun.lower() == "holbox":
         return "Quintana Roo", "INC-02: Estado normalizado (Querétaro -> Quintana Roo; Holbox)"
 
-    # Incidence 3: Balleza (4 records in CUCBA) attributed to Durango -> Chihuahua
-    if hoja == SHEET_ACADEMIC and est == "Durango" and mun.lower() == "balleza":
+    # Incidence 3: Balleza (4 records in academic sheet) attributed to Durango -> Chihuahua
+    if hoja == CAT_ACAD and est == "Durango" and mun.lower() == "balleza":
         return "Chihuahua", "INC-03: Estado normalizado (Durango -> Chihuahua; Balleza)"
 
     # Incidence 4: Morelia captured as state name -> Michoacán
-    if hoja == SHEET_ACADEMIC and est == "Morelia":
+    if hoja == CAT_ACAD and est == "Morelia":
         return "Michoacán", "INC-04: Estado normalizado (Morelia -> Michoacán)"
 
     # Incidence 5: San Luís Potosí -> San Luis Potosí
@@ -101,24 +101,22 @@ def load_and_audit(source_xlsx: Path) -> tuple[pd.DataFrame, dict[str, Any]]:
         raise FileNotFoundError(f"Source workbook not found: {source_xlsx}")
 
     xl = pd.ExcelFile(source_xlsx, engine="openpyxl")
-    if SHEET_ENVIRONMENTAL not in xl.sheet_names or SHEET_ACADEMIC not in xl.sheet_names:
-        raise ValueError(
-            f"Expected sheets '{SHEET_ENVIRONMENTAL}' and '{SHEET_ACADEMIC}', found: {xl.sheet_names}"
-        )
+    if len(xl.sheet_names) < 2:
+        raise ValueError(f"Expected 2 worksheets in source workbook, found: {len(xl.sheet_names)}")
 
-    df_env_raw = pd.read_excel(source_xlsx, sheet_name=SHEET_ENVIRONMENTAL, engine="openpyxl")
-    df_acad_raw = pd.read_excel(source_xlsx, sheet_name=SHEET_ACADEMIC, engine="openpyxl")
+    df_env_raw = pd.read_excel(source_xlsx, sheet_name=SHEET_ENV_IDX, engine="openpyxl")
+    df_acad_raw = pd.read_excel(source_xlsx, sheet_name=SHEET_ACAD_IDX, engine="openpyxl")
 
-    # Standardize Bios y Agro (preserving row index; NEVER exporting project names)
+    # Standardize Environmental Studies sheet (index 0; NEVER exporting project names)
     env = pd.DataFrame({
-        "hoja_fuente": SHEET_ENVIRONMENTAL,
+        "hoja_fuente": CAT_ENV,
         "fila_excel": df_env_raw.index + 2,
         "categoria": CAT_ENV,
         "entidad_o_proyecto_hash": df_env_raw.iloc[:, 0].astype(str).str.strip(),
         "tipo_actividad": df_env_raw.iloc[:, 1].astype(str).str.strip(),
         "estado_raw": df_env_raw.iloc[:, 2],
         "municipio_raw": df_env_raw.iloc[:, 3],
-        "localidad_raw": pd.NA,  # Bios y Agro has no separate locality column
+        "localidad_raw": pd.NA,
         "nivel_o_programa": df_env_raw.iloc[:, 4].astype(str).str.strip(),
         "lat_dd": pd.to_numeric(df_env_raw.iloc[:, 9], errors="coerce"),
         "lon_dd": pd.to_numeric(df_env_raw.iloc[:, 14], errors="coerce"),
@@ -132,9 +130,9 @@ def load_and_audit(source_xlsx: Path) -> tuple[pd.DataFrame, dict[str, Any]]:
         ],
     })
 
-    # Standardize CUCBA (preserving missing values as pd.NA — Incidence 6)
+    # Standardize Academic Activity sheet (index 1; preserving missing values as pd.NA — Incidence 6)
     acad = pd.DataFrame({
-        "hoja_fuente": SHEET_ACADEMIC,
+        "hoja_fuente": CAT_ACAD,
         "fila_excel": df_acad_raw.index + 2,
         "categoria": CAT_ACAD,
         "entidad_o_proyecto_hash": df_acad_raw.iloc[:, 0].astype(str).str.strip(),
@@ -175,9 +173,9 @@ def load_and_audit(source_xlsx: Path) -> tuple[pd.DataFrame, dict[str, Any]]:
     df["dms_dd_diff_lat"] = (df["lat_dd"] - df["lat_dms_check"]).abs()
     df["dms_dd_diff_lon"] = (df["lon_dd"] - df["lon_dms_check"]).abs()
 
-    # Incidence 1: Bios y Agro row 67 — Jalisco/Tomatlán recorded above 23°N (~29.2°N)
+    # Incidence 1: Environmental sheet row 67 — Jalisco/Tomatlán recorded above 23°N
     mask_outlier = (
-        (df["hoja_fuente"] == SHEET_ENVIRONMENTAL)
+        (df["hoja_fuente"] == CAT_ENV)
         & (df["estado_norm"] == "Jalisco")
         & (df["lat_dd"] > 23.0)
     )
@@ -186,8 +184,8 @@ def load_and_audit(source_xlsx: Path) -> tuple[pd.DataFrame, dict[str, Any]]:
     )
 
     # Flag missing fields (Incidence 6) without inventing values
-    mask_missing_mun = (df["hoja_fuente"] == SHEET_ACADEMIC) & df["municipio_raw"].isna()
-    mask_missing_loc = (df["hoja_fuente"] == SHEET_ACADEMIC) & df["localidad_raw"].isna()
+    mask_missing_mun = (df["hoja_fuente"] == CAT_ACAD) & df["municipio_raw"].isna()
+    mask_missing_loc = (df["hoja_fuente"] == CAT_ACAD) & df["localidad_raw"].isna()
     df.loc[mask_missing_mun, "qa_flag"] = df.loc[mask_missing_mun, "qa_flag"].apply(
         lambda s: "INC-06: Municipio faltante preservado como NA" if s == "OK" else f"{s}; INC-06: Municipio NA"
     )
@@ -218,16 +216,16 @@ def load_and_audit(source_xlsx: Path) -> tuple[pd.DataFrame, dict[str, Any]]:
     dup_group_counts = df.groupby(dup_cols, dropna=False).size()
     dup_groups_n = int((dup_group_counts > 1).sum())
 
-    # Count unique project/locality names in Bios y Agro (without exposing names)
+    # Count unique project/locality labels in Environmental sheet (without exposing names)
     uniq_env_names = int(df_env_raw.iloc[:, 0].astype(str).str.strip().nunique())
 
     audit_summary = {
         "generated_on": date.today().isoformat(),
         "working_crs": "EPSG:4326 (supuesto WGS84; datum original no declarado en fuente)",
         "total_rows_original": int(len(df)),
-        "rows_bios_y_agro": int(len(df_env_raw)),
-        "rows_cucba": int(len(df_acad_raw)),
-        "unique_project_labels_bios_y_agro": uniq_env_names,
+        "rows_estudios_ambientales": int(len(df_env_raw)),
+        "rows_actividad_academica": int(len(df_acad_raw)),
+        "unique_project_labels_estudios_ambientales": uniq_env_names,
         "valid_coords_original": int(df["coord_valid_mx"].sum()),
         "excluded_outliers": int(mask_outlier.sum()),
         "exact_duplicate_groups": dup_groups_n,
@@ -238,8 +236,8 @@ def load_and_audit(source_xlsx: Path) -> tuple[pd.DataFrame, dict[str, Any]]:
         "inc_03_balleza_fixed": int(df["qa_flag"].str.contains("INC-03").sum()),
         "inc_04_morelia_fixed": int(df["qa_flag"].str.contains("INC-04").sum()),
         "inc_05_slp_fixed": int(df["qa_flag"].str.contains("INC-05").sum()),
-        "inc_06_missing_municipio_cucba": int(mask_missing_mun.sum()),
-        "inc_06_missing_localidad_cucba": int(mask_missing_loc.sum()),
+        "inc_06_missing_municipio_academica": int(mask_missing_mun.sum()),
+        "inc_06_missing_localidad_academica": int(mask_missing_loc.sum()),
         "max_dms_dd_diff_deg": float(
             max(df["dms_dd_diff_lat"].max(skipna=True), df["dms_dd_diff_lon"].max(skipna=True))
         ),
@@ -279,14 +277,14 @@ def aggregate_grid_05deg(df: pd.DataFrame) -> tuple[pd.DataFrame, dict[str, Any]
 
         # Dataset A: Original valid records
         n_tot = int(len(grp))
-        n_env = int((grp["hoja_fuente"] == SHEET_ENVIRONMENTAL).sum())
-        n_acad = int((grp["hoja_fuente"] == SHEET_ACADEMIC).sum())
+        n_env = int((grp["hoja_fuente"] == CAT_ENV).sum())
+        n_acad = int((grp["hoja_fuente"] == CAT_ACAD).sum())
 
         # Dataset B: Deduplicated exact rows
         grp_dedup = grp[~grp["is_exact_duplicate_extra"]]
         n_tot_dedup = int(len(grp_dedup))
-        n_env_dedup = int((grp_dedup["hoja_fuente"] == SHEET_ENVIRONMENTAL).sum())
-        n_acad_dedup = int((grp_dedup["hoja_fuente"] == SHEET_ACADEMIC).sum())
+        n_env_dedup = int((grp_dedup["hoja_fuente"] == CAT_ENV).sum())
+        n_acad_dedup = int((grp_dedup["hoja_fuente"] == CAT_ACAD).sum())
         delta_dedup = n_tot - n_tot_dedup
 
         if n_env > 0 and n_acad > 0:
@@ -297,7 +295,7 @@ def aggregate_grid_05deg(df: pd.DataFrame) -> tuple[pd.DataFrame, dict[str, Any]
             dom_short = "Estudios ambientales"
         else:
             dom = CAT_ACAD
-            dom_short = "Actividades académicas"
+            dom_short = "Actividad académica"
 
         estados = "; ".join(sorted(grp["estado_norm"].unique()))
         f_class = classify_frequency(n_tot)
@@ -329,10 +327,10 @@ def aggregate_grid_05deg(df: pd.DataFrame) -> tuple[pd.DataFrame, dict[str, Any]
             "Centroid_Lat": round(lat_min + 0.25, 2),
             "Centroid_Lon": round(lon_min + 0.25, 2),
             "Total_Registros_Original": n_tot,
-            "Estudios_Ambientales_BiosAgro": n_env,
-            "Actividades_Academicas_CUCBA": n_acad,
+            "Estudios_Ambientales": n_env,
+            "Actividad_Academica": n_acad,
             "Total_Registros_Deduplicado": n_tot_dedup,
-            "Academico_Deduplicado": n_acad_dedup,
+            "Actividad_Academica_Deduplicado": n_acad_dedup,
             "Delta_Deduplicacion": delta_dedup,
             "Clase_Frecuencia": f_class,
             "Clase_Frecuencia_Deduplicada": f_class_dedup,
@@ -413,7 +411,7 @@ def aggregate_grid_05deg(df: pd.DataFrame) -> tuple[pd.DataFrame, dict[str, Any]
         "cells_low_freq_n_le_2": int(len(low_freq_cells)),
         "records_in_low_freq_cells": int(low_freq_cells["Total_Registros_Original"].sum()),
         "cells_env_only": int((grid_df["Categoria_Dominante"] == "Estudios ambientales").sum()),
-        "cells_acad_only": int((grid_df["Categoria_Dominante"] == "Actividades académicas").sum()),
+        "cells_acad_only": int((grid_df["Categoria_Dominante"] == "Actividad académica").sum()),
         "cells_mixed": int((grid_df["Categoria_Dominante"] == "Mixta").sum()),
     }
     return grid_df, geojson, grid_stats
@@ -429,20 +427,20 @@ def aggregate_states(df: pd.DataFrame) -> pd.DataFrame:
     for est, grp in clean.groupby("estado_norm"):
         grp_d = grp[~grp["is_exact_duplicate_extra"]]
         n_tot = int(len(grp))
-        n_env = int((grp["hoja_fuente"] == SHEET_ENVIRONMENTAL).sum())
-        n_acad = int((grp["hoja_fuente"] == SHEET_ACADEMIC).sum())
+        n_env = int((grp["hoja_fuente"] == CAT_ENV).sum())
+        n_acad = int((grp["hoja_fuente"] == CAT_ACAD).sum())
         n_tot_d = int(len(grp_d))
-        n_acad_d = int((grp_d["hoja_fuente"] == SHEET_ACADEMIC).sum())
+        n_acad_d = int((grp_d["hoja_fuente"] == CAT_ACAD).sum())
         n_cells = int(grp["Cell_ID"].nunique())
         # Count non-missing unique municipalities only (preserves Incidence 6 NA)
         n_muns = int(grp["municipio_raw"].dropna().nunique())
         rows.append({
             "Estado": est,
             "Total_Registros_Original": n_tot,
-            "Estudios_Ambientales_BiosAgro": n_env,
-            "Actividades_Academicas_CUCBA": n_acad,
+            "Estudios_Ambientales": n_env,
+            "Actividad_Academica": n_acad,
             "Total_Registros_Deduplicado": n_tot_d,
-            "Academico_Deduplicado": n_acad_d,
+            "Actividad_Academica_Deduplicado": n_acad_d,
             "Delta_Deduplicacion": n_tot - n_tot_d,
             "Celdas_05deg_Cubiertas": n_cells,
             "Municipios_Registrados_NoNulos": n_muns,
@@ -458,14 +456,14 @@ def aggregate_activity_types(df: pd.DataFrame) -> pd.DataFrame:
 
     def bucket_type(row: pd.Series) -> str:
         t = str(row["tipo_actividad"])
-        if row["hoja_fuente"] == SHEET_ACADEMIC:
+        if row["hoja_fuente"] == CAT_ACAD:
             if t.startswith("Herbario"):
-                return "Consulta de herbarios (CUCBA)"
+                return "Consulta de herbarios"
             if "Colecta botánica" in t:
-                return "Colecta botánica (CUCBA)"
+                return "Colecta botánica"
             if "Verano científico" in t:
-                return "Verano científico / voluntariado (CUCBA)"
-            return "Trabajo de laboratorio (CUCBA)"
+                return "Verano científico / voluntariado"
+            return "Trabajo de laboratorio"
         return t
 
     clean["Grupo_Actividad"] = clean.apply(bucket_type, axis=1)
@@ -473,7 +471,7 @@ def aggregate_activity_types(df: pd.DataFrame) -> pd.DataFrame:
     for (hoja, grp_act), g in clean.groupby(["hoja_fuente", "Grupo_Actividad"]):
         gd = g[~g["is_exact_duplicate_extra"]]
         rows.append({
-            "Origen_Hoja": hoja,
+            "Categoria_Origen": hoja,
             "Tipo_Actividad_Publico": grp_act,
             "Registros_Original_Validos": int(len(g)),
             "Registros_Deduplicados_Validos": int(len(gd)),
@@ -481,7 +479,7 @@ def aggregate_activity_types(df: pd.DataFrame) -> pd.DataFrame:
             "Estados_Cubiertos": int(g["estado_norm"].nunique()),
         })
     return pd.DataFrame(rows).sort_values(
-        ["Origen_Hoja", "Registros_Original_Validos"], ascending=[True, False]
+        ["Categoria_Origen", "Registros_Original_Validos"], ascending=[True, False]
     ).reset_index(drop=True)
 
 
@@ -489,10 +487,10 @@ def write_synthetic_example(out_examples: Path) -> None:
     """Create a 100% synthetic example file demonstrating schema without real data."""
     out_examples.mkdir(parents=True, exist_ok=True)
     syn = pd.DataFrame([
-        {"Sheet_Role": "Bios y Agro (Synthetic)", "Activity_Type": "Manifestación de Impacto Ambiental", "State": "Jalisco", "Grid_Lat_Min": 20.5, "Grid_Lon_Min": -103.5, "Record_Count": 5, "Note": "Fictional sample for pipeline testing"},
-        {"Sheet_Role": "Bios y Agro (Synthetic)", "Activity_Type": "Documento Técnico Unificado (CUSTF)", "State": "Nayarit", "Grid_Lat_Min": 21.0, "Grid_Lon_Min": -105.0, "Record_Count": 3, "Note": "Fictional sample for pipeline testing"},
-        {"Sheet_Role": "CUCBA (Synthetic)", "Activity_Type": "Colecta botánica", "State": "Chihuahua", "Grid_Lat_Min": 28.5, "Grid_Lon_Min": -106.5, "Record_Count": 4, "Note": "Fictional sample for pipeline testing"},
-        {"Sheet_Role": "CUCBA (Synthetic)", "Activity_Type": "Consulta de herbarios", "State": "Ciudad de México", "Grid_Lat_Min": 19.0, "Grid_Lon_Min": -99.5, "Record_Count": 2, "Note": "Fictional sample for pipeline testing"},
+        {"Category": "Estudios ambientales (Synthetic)", "Activity_Type": "Manifestación de Impacto Ambiental", "State": "Jalisco", "Grid_Lat_Min": 20.5, "Grid_Lon_Min": -103.5, "Record_Count": 5, "Note": "Fictional sample for pipeline testing"},
+        {"Category": "Estudios ambientales (Synthetic)", "Activity_Type": "Documento Técnico Unificado (CUSTF)", "State": "Nayarit", "Grid_Lat_Min": 21.0, "Grid_Lon_Min": -105.0, "Record_Count": 3, "Note": "Fictional sample for pipeline testing"},
+        {"Category": "Actividad académica (Synthetic)", "Activity_Type": "Colecta botánica", "State": "Chihuahua", "Grid_Lat_Min": 28.5, "Grid_Lon_Min": -106.5, "Record_Count": 4, "Note": "Fictional sample for pipeline testing"},
+        {"Category": "Actividad académica (Synthetic)", "Activity_Type": "Consulta de herbarios", "State": "Ciudad de México", "Grid_Lat_Min": 19.0, "Grid_Lon_Min": -99.5, "Record_Count": 2, "Note": "Fictional sample for pipeline testing"},
     ])
     syn.to_csv(out_examples / "synthetic_sample.csv", index=False, encoding="utf-8")
 
@@ -520,8 +518,8 @@ def run_pipeline(source_xlsx: Path, repo_root: Path) -> dict[str, Any]:
         "audit": audit_summary,
         "grid_stats": grid_stats,
         "states_covered": int(len(state_df)),
-        "states_bios_y_agro": int((state_df["Estudios_Ambientales_BiosAgro"] > 0).sum()),
-        "states_cucba": int((state_df["Actividades_Academicas_CUCBA"] > 0).sum()),
+        "states_estudios_ambientales": int((state_df["Estudios_Ambientales"] > 0).sum()),
+        "states_actividad_academica": int((state_df["Actividad_Academica"] > 0).sum()),
         "dedup_cell_comparison": grid_df[grid_df["Delta_Deduplicacion"] > 0][
             ["Cell_ID", "Estados_Cubiertos", "Total_Registros_Original", "Total_Registros_Deduplicado", "Delta_Deduplicacion"]
         ].to_dict(orient="records"),

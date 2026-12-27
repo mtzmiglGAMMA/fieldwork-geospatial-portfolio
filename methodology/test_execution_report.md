@@ -12,9 +12,9 @@
 
 | # | Prueba Ejecutada | Verificación Cubierta | Resultado |
 | :-: | :--- | :--- | :---: |
-| 1 | `test_01_source_two_sheets_and_204_rows` | Lectura de hojas `Bios y Agro` (`122`) y `CUCBA` (`82`) = `204` filas originales. | **PASS** |
+| 1 | `test_01_source_two_sheets_and_204_rows` | Lectura de ambas hojas (*Estudios ambientales* `122` y *Actividad académica* `82`) = `204` filas originales. | **PASS** |
 | 2 | `test_02_exact_duplicates_8_extra_rows` | Identificación de `6` grupos idénticos (`8` filas extra) → `196` filas totales (`195` válidas). | **PASS** |
-| 3 | `test_03_outlier_exclusion_and_missing_fields_preserved` | Exclusión del outlier latitudinal fila `67` (`203` válidas) y preservación como `NA` de filas `69` y `79` en `CUCBA`. | **PASS** |
+| 3 | `test_03_outlier_exclusion_and_missing_fields_preserved` | Exclusión del outlier latitudinal fila `67` (`203` válidas) y preservación como `NA` de filas `69` y `79` en *Actividad académica*. | **PASS** |
 | 4 | `test_04_state_normalizations_inc02_to_inc05` | Normalización de Holbox (`1`), Balleza (`4`), Morelia (`4`) y San Luis Potosí (`1`). | **PASS** |
 | 5 | `test_05_dms_to_decimal_degree_consistency` | Recálculo independiente GMS → grados decimales (`diferencia máxima = 0.0° < 1e-6`). | **PASS** |
 | 6 | `test_06_grid_generation_79_cells` | Generación exacta de `79` celdas `0.5° × 0.5°` tanto en Serie A (`203`) como en Serie B (`195`), con `5` celdas afectadas. | **PASS** |

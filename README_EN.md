@@ -26,16 +26,16 @@ It demonstrates verifiable skills in geospatial QA/QC, Python automation, exact-
 
 ## 3. Territorial Scope
 
-* **Mexican federal states covered:** **`22` of `32`** (`7` states in *Bios y Agro* environmental study records and `19` states in *CUCBA* academic field records).
-* **Active geographic grid:** **`79` cells** at `0.5° × 0.5°` (`23` environmental-only, `48` academic-only, and `8` mixed).
+* **Mexican federal states covered:** **`22` of `32`** (`7` states in *Estudios ambientales* and `19` states in *Actividad académica*).
+* **Active geographic grid:** **`79` cells** at `0.5° × 0.5°` (`23` *Estudios ambientales*, `48` *Actividad académica*, and `8` mixed).
 * **Highest concentrations:** Jalisco (`115` valid records across `23` cells), Nayarit (`16` across `7` cells), Chihuahua (`15` original / `9` deduplicated across `7` cells), and Durango (`9` original / `8` deduplicated across `7` cells).
 
 ## 4. Data Characteristics
 
 Derived public datasets originate from a local workbook kept outside the repository (`204` rows across two worksheets):
 
-* **Environmental study records from `Bios y Agro` (`122` original rows; `121` valid):** linked to `99` project/site labels across permitting categories (EIA/MIA, forestry land-use change DTU/ETJ, compliance monitoring, modifications, exemptions, and environmental damage studies). These **do not** represent `122` independent projects, clients, or contracts.
-* **Academic and field activity records from `CUCBA` (`82` original rows; `74` after exact-row deduplication):** botanical collecting, herbarium visits, scientific summer campaigns, and lab work.
+* ***Estudios ambientales* (`122` original rows; `121` valid):** environmental study records linked to `99` site labels across permitting categories (EIA/MIA, forestry land-use change DTU/ETJ, compliance monitoring, modifications, exemptions, and environmental damage studies). These **do not** represent `122` independent projects, clients, or contracts.
+* ***Actividad académica* (`82` original rows; `74` after exact-row deduplication):** botanical collecting, herbarium visits, scientific summer campaigns, and lab work.
 * **Synthetic example:** [data/examples/synthetic_sample.csv](data/examples/synthetic_sample.csv) provides a 100% fictional schema sample.
 
 ## 5. Geospatial Methodology
@@ -51,15 +51,15 @@ Six documented QA/QC rules are applied strictly to derived data ([methodology/da
 
 | Code | Source Finding | Action Taken on Derived Data |
 | :---: | :--- | :--- |
-| **INC-01** | `Bios y Agro` row `67`: Jalisco/Tomatlán recorded above `23°N` (latitudinal inconsistency). | Excluded from clean maps without inventing a coordinate (`204 → 203` valid). |
-| **INC-02** | `Bios y Agro` row `102`: `Holbox` listed under `Querétaro`. | Normalized to **`Quintana Roo`**. |
-| **INC-03** | `CUCBA` rows `16–19`: `4` `Balleza` records listed under `Durango`. | Normalized to **`Chihuahua`**. |
-| **INC-04** | `CUCBA` rows `42, 55, 72, 77`: `Morelia` entered as state name. | Normalized to **`Michoacán`**. |
-| **INC-05** | `CUCBA` row `59`: spelling `San Luís Potosí`. | Normalized to **`San Luis Potosí`**. |
-| **INC-06** | `CUCBA` row `69` (empty municipality) & row `79` (empty locality). | Preserved as `NA` with zero imputation. |
+| **INC-01** | *Estudios ambientales* row `67`: Jalisco/Tomatlán recorded above `23°N` (latitudinal inconsistency). | Excluded from clean maps without inventing a coordinate (`204 → 203` valid). |
+| **INC-02** | *Estudios ambientales* row `102`: `Holbox` listed under `Querétaro`. | Normalized to **`Quintana Roo`**. |
+| **INC-03** | *Actividad académica* rows `16–19`: `4` `Balleza` records listed under `Durango`. | Normalized to **`Chihuahua`**. |
+| **INC-04** | *Actividad académica* rows `42, 55, 72, 77`: `Morelia` entered as state name. | Normalized to **`Michoacán`**. |
+| **INC-05** | *Actividad académica* row `59`: spelling `San Luís Potosí`. | Normalized to **`San Luis Potosí`**. |
+| **INC-06** | *Actividad académica* row `69` (empty municipality) & row `79` (empty locality). | Preserved as `NA` with zero imputation. |
 
 * **DMS vs. Decimal Degrees cross-check:** `0.0°` maximum discrepancy across all `204` rows.
-* **Exact-row deduplication sensitivity:** `6` identical row groups in *CUCBA* (`8` extra rows; `0` in *Bios y Agro*). Series A (`204` rows → `203` valid, `79` cells) vs. Series B (`196` rows → `195` valid, `79` cells; only `5` northern cells reduce frequency, `0` cells disappear).
+* **Exact-row deduplication sensitivity:** `6` identical row groups in *Actividad académica* (`8` extra rows; `0` in *Estudios ambientales*). Series A (`204` rows → `203` valid, `79` cells) vs. Series B (`196` rows → `195` valid, `79` cells; only `5` northern cells reduce frequency, `0` cells disappear).
 
 ## 7. Tools Used
 
@@ -98,7 +98,7 @@ See Windows (including QGIS 3.34 LTR Python), Linux, and macOS setup instruction
 
 * **No temporal field:** Neither source sheet includes dates or years; no timeline is fabricated from row order.
 * **Unverified original datum:** `EPSG:4326` (WGS84) is explicitly documented as a working assumption.
-* **Unlabeled exact duplicates:** Without voucher IDs or dates, identical rows in `CUCBA` are evaluated via sensitivity analysis rather than assumed to be errors.
+* **Unlabeled exact duplicates:** Without voucher IDs or dates, identical rows in *Actividad académica* are evaluated via sensitivity analysis rather than assumed to be errors.
 * **Record-level granularity:** Environmental study rows reflect recorded permitting activities rather than independent contracts or clients.
 
 ## 12. Privacy and Data Protection

@@ -4,8 +4,8 @@
 
 El flujo toma como única fuente el libro local `Participaciones Trabajo de Campo Academico y Laboral.xlsx` (externo al repositorio público), conformado por dos hojas:
 
-* **Hoja `Bios y Agro` (`122` registros):** registros de estudios ambientales asociados a `99` denominaciones de proyecto/localidad. Varios nombres aparecen repetidos por distintos tipos de trámite ambiental sobre un mismo sitio, por lo que los `122` registros **no** deben interpretarse como `122` proyectos independientes, clientes ni contratos.
-* **Hoja `CUCBA` (`82` registros):** registros de actividades académicas y de campo (colectas botánicas, visitas a herbarios, veranos científicos y laboratorio).
+* **Estudios ambientales (`122` registros):** registros de estudios ambientales asociados a `99` denominaciones de sitio. Varios nombres aparecen repetidos por distintos tipos de trámite ambiental sobre un mismo sitio, por lo que los `122` registros **no** deben interpretarse como `122` proyectos independientes, clientes ni contratos.
+* **Actividad académica (`82` registros):** registros de actividad académica y de campo (colectas botánicas, visitas a herbarios, veranos científicos y laboratorio).
 * **Total original:** `204` filas. El archivo fuente permanece intacto, fuera del repositorio y bloqueado mediante `.gitignore`.
 
 ## 2. Sistema de Referencia Espacial y Validación de Coordenadas
@@ -18,12 +18,12 @@ El flujo toma como única fuente el libro local `Participaciones Trabajo de Camp
 
 Las correcciones se ejecutan únicamente en memoria y en las salidas derivadas (sin alterar jamás el Excel fuente):
 
-1. **INC-01 (Outlier latitudinal excluido):** Fila `67` de *Bios y Agro* (Jalisco, Tomatlán registrada por encima de `23°N`). Excluida de la cartografía limpia sin inventar la coordenada correcta (`204 → 203` registros válidos).
-2. **INC-02 (Holbox):** Fila `102` de *Bios y Agro* normalizada de `Querétaro` a **`Quintana Roo`** por ubicación y coordenadas verificadas.
-3. **INC-03 (Balleza):** Cuatro registros de *CUCBA* (filas `16–19`) normalizados de `Durango` a **`Chihuahua`**.
-4. **INC-04 (Morelia):** Cuatro registros de *CUCBA* (filas `42`, `55`, `72`, `77`) normalizados de `Morelia` a **`Michoacán`**.
-5. **INC-05 (Ortografía):** Normalización de `San Luís Potosí` a **`San Luis Potosí`** (fila `59` de *CUCBA*).
-6. **INC-06 (Campos faltantes):** Fila `69` (*CUCBA*, municipio vacío) y fila `79` (*CUCBA*, localidad vacía) preservados como `NA` sin imputación.
+1. **INC-01 (Outlier latitudinal excluido):** Fila `67` de *Estudios ambientales* (Jalisco, Tomatlán registrada por encima de `23°N`). Excluida de la cartografía limpia sin inventar la coordenada correcta (`204 → 203` registros válidos).
+2. **INC-02 (Holbox):** Fila `102` de *Estudios ambientales* normalizada de `Querétaro` a **`Quintana Roo`** por ubicación y coordenadas verificadas.
+3. **INC-03 (Balleza):** Cuatro registros de *Actividad académica* (filas `16–19`) normalizados de `Durango` a **`Chihuahua`**.
+4. **INC-04 (Morelia):** Cuatro registros de *Actividad académica* (filas `42`, `55`, `72`, `77`) normalizados de `Morelia` a **`Michoacán`**.
+5. **INC-05 (Ortografía):** Normalización de `San Luís Potosí` a **`San Luis Potosí`** (fila `59` de *Actividad académica*).
+6. **INC-06 (Campos faltantes):** Fila `69` (*Actividad académica*, municipio vacío) y fila `79` (*Actividad académica*, localidad vacía) preservados como `NA` sin imputación.
 
 ## 4. Agregación en Cuadrícula de `0.5° × 0.5°` y Clasificación de Densidad
 
@@ -33,7 +33,7 @@ Las correcciones se ejecutan únicamente en memoria y en las salidas derivadas (
 
 ## 5. Análisis de Sensibilidad por Deduplicación Exacta
 
-Se identificaron **6 grupos de filas completamente idénticas en `CUCBA`** (`8` filas adicionales por repetición exacta; `0` en `Bios y Agro`). Al carecer de fechas o identificadores de voucher, no se asume que correspondan a errores; se reportan ambas series de manera transparente:
+Se identificaron **6 grupos de filas completamente idénticas en *Actividad académica*** (`8` filas adicionales por repetición exacta; `0` en *Estudios ambientales*). Al carecer de fechas o identificadores de voucher, no se asume que correspondan a errores; se reportan ambas series de manera transparente:
 
 * **Serie A (Registros originales):** `204` filas → `203` coordenadas válidas → **`79` celdas**, `22` estados.
 * **Serie B (Deduplicación exacta de filas):** `196` filas → `195` coordenadas válidas → **`79` celdas**, `22` estados (`5` celdas en Chihuahua, Durango y Sonora reducen su conteo en `1–3` registros; ninguna celda desaparece).

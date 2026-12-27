@@ -32,6 +32,9 @@ FORBIDDEN_EXTENSIONS = {".xlsx", ".xls", ".xlsm", ".doc", ".docx", ".pdf"}
 
 # Private project/client names from source Excel & personal sensitive tokens that MUST NEVER leak
 BANNED_PATTERNS = [
+    r"Bios\s*y\s*Agro",
+    r"BiosAgro",
+    r"\bCUCBA\b",
     r"MARAYE",
     r"Rancho\s+Leonero",
     r"Ocean\s+Grill",

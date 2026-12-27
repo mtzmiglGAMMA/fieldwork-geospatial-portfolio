@@ -1,4 +1,4 @@
-Estado,Total_Registros_Original,Estudios_Ambientales_BiosAgro,Actividades_Academicas_CUCBA,Total_Registros_Deduplicado,Academico_Deduplicado,Delta_Deduplicacion,Celdas_05deg_Cubiertas,Municipios_Registrados_NoNulos
+Estado,Total_Registros_Original,Estudios_Ambientales,Actividad_Academica,Total_Registros_Deduplicado,Actividad_Academica_Deduplicado,Delta_Deduplicacion,Celdas_05deg_Cubiertas,Municipios_Registrados_NoNulos
 Jalisco,115,98,17,115,17,0,23,36
 Nayarit,16,16,0,16,0,0,7,6
 Chihuahua,15,0,15,9,9,6,7,8
