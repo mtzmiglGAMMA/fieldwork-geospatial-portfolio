@@ -1,0 +1,4116 @@
+{
+  "type": "FeatureCollection",
+  "name": "mexico_fieldwork_grid_05deg_anonymized",
+  "crs_note": "EPSG:4326 (WGS84 working assumption; original datum unspecified in source)",
+  "generated_on": "2026-12-27",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_20.5N_103.5W",
+        "total": 44,
+        "ambiental": 43,
+        "academico": 1,
+        "total_dedup": 44,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "16+",
+        "clase_frec_dedup": "16+",
+        "clase_priv": "16+",
+        "baja_frec": false,
+        "categoria": "Mixta",
+        "categoria_larga": "Mixta (Estudios ambientales + Actividades académicas)",
+        "mia_exencion": 18,
+        "custf_dtu_etj": 3,
+        "seg_mod_otros": 22,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -103.5,
+              20.5
+            ],
+            [
+              -103.0,
+              20.5
+            ],
+            [
+              -103.0,
+              21.0
+            ],
+            [
+              -103.5,
+              21.0
+            ],
+            [
+              -103.5,
+              20.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_20.5N_105.5W",
+        "total": 21,
+        "ambiental": 21,
+        "academico": 0,
+        "total_dedup": 21,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "16+",
+        "clase_frec_dedup": "16+",
+        "clase_priv": "16+",
+        "baja_frec": false,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 10,
+        "custf_dtu_etj": 9,
+        "seg_mod_otros": 2,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Jalisco; Nayarit"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.5,
+              20.5
+            ],
+            [
+              -105.0,
+              20.5
+            ],
+            [
+              -105.0,
+              21.0
+            ],
+            [
+              -105.5,
+              21.0
+            ],
+            [
+              -105.5,
+              20.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_20.5N_104.0W",
+        "total": 7,
+        "ambiental": 4,
+        "academico": 3,
+        "total_dedup": 7,
+        "academico_dedup": 3,
+        "delta_dedup": 0,
+        "clase_frec": "5–7",
+        "clase_frec_dedup": "5–7",
+        "clase_priv": "5–7",
+        "baja_frec": false,
+        "categoria": "Mixta",
+        "categoria_larga": "Mixta (Estudios ambientales + Actividades académicas)",
+        "mia_exencion": 4,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 2,
+        "herbarios_lab": 1,
+        "verano_cientifico": 0,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -104.0,
+              20.5
+            ],
+            [
+              -103.5,
+              20.5
+            ],
+            [
+              -103.5,
+              21.0
+            ],
+            [
+              -104.0,
+              21.0
+            ],
+            [
+              -104.0,
+              20.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_19.5N_103.5W",
+        "total": 6,
+        "ambiental": 6,
+        "academico": 0,
+        "total_dedup": 6,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "5–7",
+        "clase_frec_dedup": "5–7",
+        "clase_priv": "5–7",
+        "baja_frec": false,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 6,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -103.5,
+              19.5
+            ],
+            [
+              -103.0,
+              19.5
+            ],
+            [
+              -103.0,
+              20.0
+            ],
+            [
+              -103.5,
+              20.0
+            ],
+            [
+              -103.5,
+              19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_20.0N_103.5W",
+        "total": 6,
+        "ambiental": 5,
+        "academico": 1,
+        "total_dedup": 6,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "5–7",
+        "clase_frec_dedup": "5–7",
+        "clase_priv": "5–7",
+        "baja_frec": false,
+        "categoria": "Mixta",
+        "categoria_larga": "Mixta (Estudios ambientales + Actividades académicas)",
+        "mia_exencion": 4,
+        "custf_dtu_etj": 1,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -103.5,
+              20.0
+            ],
+            [
+              -103.0,
+              20.0
+            ],
+            [
+              -103.0,
+              20.5
+            ],
+            [
+              -103.5,
+              20.5
+            ],
+            [
+              -103.5,
+              20.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_20.0N_104.0W",
+        "total": 5,
+        "ambiental": 5,
+        "academico": 0,
+        "total_dedup": 5,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "5–7",
+        "clase_frec_dedup": "5–7",
+        "clase_priv": "5–7",
+        "baja_frec": false,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 1,
+        "custf_dtu_etj": 3,
+        "seg_mod_otros": 1,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -104.0,
+              20.0
+            ],
+            [
+              -103.5,
+              20.0
+            ],
+            [
+              -103.5,
+              20.5
+            ],
+            [
+              -104.0,
+              20.5
+            ],
+            [
+              -104.0,
+              20.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_26.5N_106.5W",
+        "total": 5,
+        "ambiental": 0,
+        "academico": 5,
+        "total_dedup": 2,
+        "academico_dedup": 2,
+        "delta_dedup": 3,
+        "clase_frec": "5–7",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "5–7",
+        "baja_frec": false,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 5,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Chihuahua; Durango"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -106.5,
+              26.5
+            ],
+            [
+              -106.0,
+              26.5
+            ],
+            [
+              -106.0,
+              27.0
+            ],
+            [
+              -106.5,
+              27.0
+            ],
+            [
+              -106.5,
+              26.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_28.0N_109.0W",
+        "total": 5,
+        "ambiental": 0,
+        "academico": 5,
+        "total_dedup": 4,
+        "academico_dedup": 4,
+        "delta_dedup": 1,
+        "clase_frec": "5–7",
+        "clase_frec_dedup": "3–4",
+        "clase_priv": "5–7",
+        "baja_frec": false,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 5,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Chihuahua; Sonora"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -109.0,
+              28.0
+            ],
+            [
+              -108.5,
+              28.0
+            ],
+            [
+              -108.5,
+              28.5
+            ],
+            [
+              -109.0,
+              28.5
+            ],
+            [
+              -109.0,
+              28.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_19.0N_105.5W",
+        "total": 4,
+        "ambiental": 3,
+        "academico": 1,
+        "total_dedup": 4,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "3–4",
+        "clase_frec_dedup": "3–4",
+        "clase_priv": "3–4",
+        "baja_frec": false,
+        "categoria": "Mixta",
+        "categoria_larga": "Mixta (Estudios ambientales + Actividades académicas)",
+        "mia_exencion": 1,
+        "custf_dtu_etj": 1,
+        "seg_mod_otros": 1,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 1,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.5,
+              19.0
+            ],
+            [
+              -105.0,
+              19.0
+            ],
+            [
+              -105.0,
+              19.5
+            ],
+            [
+              -105.5,
+              19.5
+            ],
+            [
+              -105.5,
+              19.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_20.0N_105.0W",
+        "total": 4,
+        "ambiental": 1,
+        "academico": 3,
+        "total_dedup": 4,
+        "academico_dedup": 3,
+        "delta_dedup": 0,
+        "clase_frec": "3–4",
+        "clase_frec_dedup": "3–4",
+        "clase_priv": "3–4",
+        "baja_frec": false,
+        "categoria": "Mixta",
+        "categoria_larga": "Mixta (Estudios ambientales + Actividades académicas)",
+        "mia_exencion": 1,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 3,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.0,
+              20.0
+            ],
+            [
+              -104.5,
+              20.0
+            ],
+            [
+              -104.5,
+              20.5
+            ],
+            [
+              -105.0,
+              20.5
+            ],
+            [
+              -105.0,
+              20.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_20.5N_102.5W",
+        "total": 4,
+        "ambiental": 4,
+        "academico": 0,
+        "total_dedup": 4,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "3–4",
+        "clase_frec_dedup": "3–4",
+        "clase_priv": "3–4",
+        "baja_frec": false,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 4,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -102.5,
+              20.5
+            ],
+            [
+              -102.0,
+              20.5
+            ],
+            [
+              -102.0,
+              21.0
+            ],
+            [
+              -102.5,
+              21.0
+            ],
+            [
+              -102.5,
+              20.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_29.0N_107.0W",
+        "total": 4,
+        "ambiental": 0,
+        "academico": 4,
+        "total_dedup": 2,
+        "academico_dedup": 2,
+        "delta_dedup": 2,
+        "clase_frec": "3–4",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "3–4",
+        "baja_frec": false,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 4,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Chihuahua"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -107.0,
+              29.0
+            ],
+            [
+              -106.5,
+              29.0
+            ],
+            [
+              -106.5,
+              29.5
+            ],
+            [
+              -107.0,
+              29.5
+            ],
+            [
+              -107.0,
+              29.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_19.0N_099.5W",
+        "total": 3,
+        "ambiental": 1,
+        "academico": 2,
+        "total_dedup": 3,
+        "academico_dedup": 2,
+        "delta_dedup": 0,
+        "clase_frec": "3–4",
+        "clase_frec_dedup": "3–4",
+        "clase_priv": "3–4",
+        "baja_frec": false,
+        "categoria": "Mixta",
+        "categoria_larga": "Mixta (Estudios ambientales + Actividades académicas)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 1,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 2,
+        "verano_cientifico": 0,
+        "estados": "Ciudad de México; Estado de México"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.5,
+              19.0
+            ],
+            [
+              -99.0,
+              19.0
+            ],
+            [
+              -99.0,
+              19.5
+            ],
+            [
+              -99.5,
+              19.5
+            ],
+            [
+              -99.5,
+              19.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_19.5N_104.0W",
+        "total": 3,
+        "ambiental": 3,
+        "academico": 0,
+        "total_dedup": 3,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "3–4",
+        "clase_frec_dedup": "3–4",
+        "clase_priv": "3–4",
+        "baja_frec": false,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 2,
+        "custf_dtu_etj": 1,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -104.0,
+              19.5
+            ],
+            [
+              -103.5,
+              19.5
+            ],
+            [
+              -103.5,
+              20.0
+            ],
+            [
+              -104.0,
+              20.0
+            ],
+            [
+              -104.0,
+              19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_21.0N_102.5W",
+        "total": 3,
+        "ambiental": 3,
+        "academico": 0,
+        "total_dedup": 3,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "3–4",
+        "clase_frec_dedup": "3–4",
+        "clase_priv": "3–4",
+        "baja_frec": false,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 3,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -102.5,
+              21.0
+            ],
+            [
+              -102.0,
+              21.0
+            ],
+            [
+              -102.0,
+              21.5
+            ],
+            [
+              -102.5,
+              21.5
+            ],
+            [
+              -102.5,
+              21.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_16.0N_094.0W",
+        "total": 2,
+        "ambiental": 0,
+        "academico": 2,
+        "total_dedup": 2,
+        "academico_dedup": 2,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 2,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Chiapas"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -94.0,
+              16.0
+            ],
+            [
+              -93.5,
+              16.0
+            ],
+            [
+              -93.5,
+              16.5
+            ],
+            [
+              -94.0,
+              16.5
+            ],
+            [
+              -94.0,
+              16.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_19.0N_097.0W",
+        "total": 2,
+        "ambiental": 1,
+        "academico": 1,
+        "total_dedup": 2,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Mixta",
+        "categoria_larga": "Mixta (Estudios ambientales + Actividades académicas)",
+        "mia_exencion": 1,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Veracruz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.0,
+              19.0
+            ],
+            [
+              -96.5,
+              19.0
+            ],
+            [
+              -96.5,
+              19.5
+            ],
+            [
+              -97.0,
+              19.5
+            ],
+            [
+              -97.0,
+              19.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_19.0N_099.0W",
+        "total": 2,
+        "ambiental": 0,
+        "academico": 2,
+        "total_dedup": 2,
+        "academico_dedup": 2,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 2,
+        "verano_cientifico": 0,
+        "estados": "Estado de México"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.0,
+              19.0
+            ],
+            [
+              -98.5,
+              19.0
+            ],
+            [
+              -98.5,
+              19.5
+            ],
+            [
+              -99.0,
+              19.5
+            ],
+            [
+              -99.0,
+              19.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_19.0N_105.0W",
+        "total": 2,
+        "ambiental": 2,
+        "academico": 0,
+        "total_dedup": 2,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 2,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.0,
+              19.0
+            ],
+            [
+              -104.5,
+              19.0
+            ],
+            [
+              -104.5,
+              19.5
+            ],
+            [
+              -105.0,
+              19.5
+            ],
+            [
+              -105.0,
+              19.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_19.5N_099.5W",
+        "total": 2,
+        "ambiental": 0,
+        "academico": 2,
+        "total_dedup": 2,
+        "academico_dedup": 2,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 2,
+        "verano_cientifico": 0,
+        "estados": "Ciudad de México; Estado de México"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.5,
+              19.5
+            ],
+            [
+              -99.0,
+              19.5
+            ],
+            [
+              -99.0,
+              20.0
+            ],
+            [
+              -99.5,
+              20.0
+            ],
+            [
+              -99.5,
+              19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_19.5N_101.5W",
+        "total": 2,
+        "ambiental": 0,
+        "academico": 2,
+        "total_dedup": 2,
+        "academico_dedup": 2,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 2,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Michoacán"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -101.5,
+              19.5
+            ],
+            [
+              -101.0,
+              19.5
+            ],
+            [
+              -101.0,
+              20.0
+            ],
+            [
+              -101.5,
+              20.0
+            ],
+            [
+              -101.5,
+              19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_19.5N_104.5W",
+        "total": 2,
+        "ambiental": 0,
+        "academico": 2,
+        "total_dedup": 2,
+        "academico_dedup": 2,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 1,
+        "verano_cientifico": 1,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -104.5,
+              19.5
+            ],
+            [
+              -104.0,
+              19.5
+            ],
+            [
+              -104.0,
+              20.0
+            ],
+            [
+              -104.5,
+              20.0
+            ],
+            [
+              -104.5,
+              19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_19.5N_105.5W",
+        "total": 2,
+        "ambiental": 2,
+        "academico": 0,
+        "total_dedup": 2,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 1,
+        "seg_mod_otros": 1,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.5,
+              19.5
+            ],
+            [
+              -105.0,
+              19.5
+            ],
+            [
+              -105.0,
+              20.0
+            ],
+            [
+              -105.5,
+              20.0
+            ],
+            [
+              -105.5,
+              19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_20.0N_104.5W",
+        "total": 2,
+        "ambiental": 0,
+        "academico": 2,
+        "total_dedup": 2,
+        "academico_dedup": 2,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 2,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -104.5,
+              20.0
+            ],
+            [
+              -104.0,
+              20.0
+            ],
+            [
+              -104.0,
+              20.5
+            ],
+            [
+              -104.5,
+              20.5
+            ],
+            [
+              -104.5,
+              20.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_20.0N_105.5W",
+        "total": 2,
+        "ambiental": 1,
+        "academico": 1,
+        "total_dedup": 2,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Mixta",
+        "categoria_larga": "Mixta (Estudios ambientales + Actividades académicas)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 1,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.5,
+              20.0
+            ],
+            [
+              -105.0,
+              20.0
+            ],
+            [
+              -105.0,
+              20.5
+            ],
+            [
+              -105.5,
+              20.5
+            ],
+            [
+              -105.5,
+              20.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_20.0N_106.0W",
+        "total": 2,
+        "ambiental": 2,
+        "academico": 0,
+        "total_dedup": 2,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 1,
+        "custf_dtu_etj": 1,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -106.0,
+              20.0
+            ],
+            [
+              -105.5,
+              20.0
+            ],
+            [
+              -105.5,
+              20.5
+            ],
+            [
+              -106.0,
+              20.5
+            ],
+            [
+              -106.0,
+              20.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_23.5N_105.5W",
+        "total": 2,
+        "ambiental": 0,
+        "academico": 2,
+        "total_dedup": 2,
+        "academico_dedup": 2,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 2,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Durango"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.5,
+              23.5
+            ],
+            [
+              -105.0,
+              23.5
+            ],
+            [
+              -105.0,
+              24.0
+            ],
+            [
+              -105.5,
+              24.0
+            ],
+            [
+              -105.5,
+              23.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_23.5N_106.0W",
+        "total": 2,
+        "ambiental": 0,
+        "academico": 2,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 1,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 2,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Durango"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -106.0,
+              23.5
+            ],
+            [
+              -105.5,
+              23.5
+            ],
+            [
+              -105.5,
+              24.0
+            ],
+            [
+              -106.0,
+              24.0
+            ],
+            [
+              -106.0,
+              23.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_27.0N_108.0W",
+        "total": 2,
+        "ambiental": 0,
+        "academico": 2,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 1,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 2,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Chihuahua"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -108.0,
+              27.0
+            ],
+            [
+              -107.5,
+              27.0
+            ],
+            [
+              -107.5,
+              27.5
+            ],
+            [
+              -108.0,
+              27.5
+            ],
+            [
+              -108.0,
+              27.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_28.0N_108.5W",
+        "total": 2,
+        "ambiental": 0,
+        "academico": 2,
+        "total_dedup": 2,
+        "academico_dedup": 2,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 2,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Chihuahua"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -108.5,
+              28.0
+            ],
+            [
+              -108.0,
+              28.0
+            ],
+            [
+              -108.0,
+              28.5
+            ],
+            [
+              -108.5,
+              28.5
+            ],
+            [
+              -108.5,
+              28.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_15.0N_092.5W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Chiapas"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -92.5,
+              15.0
+            ],
+            [
+              -92.0,
+              15.0
+            ],
+            [
+              -92.0,
+              15.5
+            ],
+            [
+              -92.5,
+              15.5
+            ],
+            [
+              -92.5,
+              15.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_15.5N_097.0W",
+        "total": 1,
+        "ambiental": 1,
+        "academico": 0,
+        "total_dedup": 1,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 1,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Oaxaca"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.0,
+              15.5
+            ],
+            [
+              -96.5,
+              15.5
+            ],
+            [
+              -96.5,
+              16.0
+            ],
+            [
+              -97.0,
+              16.0
+            ],
+            [
+              -97.0,
+              15.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_16.5N_093.0W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Chiapas"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -93.0,
+              16.5
+            ],
+            [
+              -92.5,
+              16.5
+            ],
+            [
+              -92.5,
+              17.0
+            ],
+            [
+              -93.0,
+              17.0
+            ],
+            [
+              -93.0,
+              16.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_16.5N_094.0W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Chiapas"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -94.0,
+              16.5
+            ],
+            [
+              -93.5,
+              16.5
+            ],
+            [
+              -93.5,
+              17.0
+            ],
+            [
+              -94.0,
+              17.0
+            ],
+            [
+              -94.0,
+              16.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_17.0N_097.5W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Oaxaca"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.5,
+              17.0
+            ],
+            [
+              -97.0,
+              17.0
+            ],
+            [
+              -97.0,
+              17.5
+            ],
+            [
+              -97.5,
+              17.5
+            ],
+            [
+              -97.5,
+              17.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_18.0N_097.5W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Oaxaca"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.5,
+              18.0
+            ],
+            [
+              -97.0,
+              18.0
+            ],
+            [
+              -97.0,
+              18.5
+            ],
+            [
+              -97.5,
+              18.5
+            ],
+            [
+              -97.5,
+              18.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_18.5N_095.5W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Veracruz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.5,
+              18.5
+            ],
+            [
+              -95.0,
+              18.5
+            ],
+            [
+              -95.0,
+              19.0
+            ],
+            [
+              -95.5,
+              19.0
+            ],
+            [
+              -95.5,
+              18.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_18.5N_098.5W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 1,
+        "verano_cientifico": 0,
+        "estados": "Puebla"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -98.5,
+              18.5
+            ],
+            [
+              -98.0,
+              18.5
+            ],
+            [
+              -98.0,
+              19.0
+            ],
+            [
+              -98.5,
+              19.0
+            ],
+            [
+              -98.5,
+              18.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_18.5N_100.5W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Estado de México"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -100.5,
+              18.5
+            ],
+            [
+              -100.0,
+              18.5
+            ],
+            [
+              -100.0,
+              19.0
+            ],
+            [
+              -100.5,
+              19.0
+            ],
+            [
+              -100.5,
+              18.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_19.0N_097.5W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Veracruz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.5,
+              19.0
+            ],
+            [
+              -97.0,
+              19.0
+            ],
+            [
+              -97.0,
+              19.5
+            ],
+            [
+              -97.5,
+              19.5
+            ],
+            [
+              -97.5,
+              19.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_19.0N_100.5W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Estado de México"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -100.5,
+              19.0
+            ],
+            [
+              -100.0,
+              19.0
+            ],
+            [
+              -100.0,
+              19.5
+            ],
+            [
+              -100.5,
+              19.5
+            ],
+            [
+              -100.5,
+              19.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_19.0N_103.5W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -103.5,
+              19.0
+            ],
+            [
+              -103.0,
+              19.0
+            ],
+            [
+              -103.0,
+              19.5
+            ],
+            [
+              -103.5,
+              19.5
+            ],
+            [
+              -103.5,
+              19.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_19.0N_104.0W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Colima"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -104.0,
+              19.0
+            ],
+            [
+              -103.5,
+              19.0
+            ],
+            [
+              -103.5,
+              19.5
+            ],
+            [
+              -104.0,
+              19.5
+            ],
+            [
+              -104.0,
+              19.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_19.5N_097.0W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 1,
+        "verano_cientifico": 0,
+        "estados": "Veracruz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.0,
+              19.5
+            ],
+            [
+              -96.5,
+              19.5
+            ],
+            [
+              -96.5,
+              20.0
+            ],
+            [
+              -97.0,
+              20.0
+            ],
+            [
+              -97.0,
+              19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_19.5N_101.0W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Michoacán"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -101.0,
+              19.5
+            ],
+            [
+              -100.5,
+              19.5
+            ],
+            [
+              -100.5,
+              20.0
+            ],
+            [
+              -101.0,
+              20.0
+            ],
+            [
+              -101.0,
+              19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_19.5N_102.0W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 1,
+        "verano_cientifico": 0,
+        "estados": "Michoacán"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -102.0,
+              19.5
+            ],
+            [
+              -101.5,
+              19.5
+            ],
+            [
+              -101.5,
+              20.0
+            ],
+            [
+              -102.0,
+              20.0
+            ],
+            [
+              -102.0,
+              19.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_20.0N_099.0W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Hidalgo"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.0,
+              20.0
+            ],
+            [
+              -98.5,
+              20.0
+            ],
+            [
+              -98.5,
+              20.5
+            ],
+            [
+              -99.0,
+              20.5
+            ],
+            [
+              -99.0,
+              20.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_20.5N_087.5W",
+        "total": 1,
+        "ambiental": 1,
+        "academico": 0,
+        "total_dedup": 1,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 1,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Quintana Roo"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.5,
+              20.5
+            ],
+            [
+              -87.0,
+              20.5
+            ],
+            [
+              -87.0,
+              21.0
+            ],
+            [
+              -87.5,
+              21.0
+            ],
+            [
+              -87.5,
+              20.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_20.5N_099.0W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Hidalgo"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.0,
+              20.5
+            ],
+            [
+              -98.5,
+              20.5
+            ],
+            [
+              -98.5,
+              21.0
+            ],
+            [
+              -99.0,
+              21.0
+            ],
+            [
+              -99.0,
+              20.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_20.5N_099.5W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Querétaro"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.5,
+              20.5
+            ],
+            [
+              -99.0,
+              20.5
+            ],
+            [
+              -99.0,
+              21.0
+            ],
+            [
+              -99.5,
+              21.0
+            ],
+            [
+              -99.5,
+              20.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_20.5N_100.5W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 1,
+        "verano_cientifico": 0,
+        "estados": "Querétaro"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -100.5,
+              20.5
+            ],
+            [
+              -100.0,
+              20.5
+            ],
+            [
+              -100.0,
+              21.0
+            ],
+            [
+              -100.5,
+              21.0
+            ],
+            [
+              -100.5,
+              20.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_20.5N_101.5W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 1,
+        "verano_cientifico": 0,
+        "estados": "Guanajuato"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -101.5,
+              20.5
+            ],
+            [
+              -101.0,
+              20.5
+            ],
+            [
+              -101.0,
+              21.0
+            ],
+            [
+              -101.5,
+              21.0
+            ],
+            [
+              -101.5,
+              20.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_20.5N_103.0W",
+        "total": 1,
+        "ambiental": 1,
+        "academico": 0,
+        "total_dedup": 1,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 1,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -103.0,
+              20.5
+            ],
+            [
+              -102.5,
+              20.5
+            ],
+            [
+              -102.5,
+              21.0
+            ],
+            [
+              -103.0,
+              21.0
+            ],
+            [
+              -103.0,
+              20.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_20.5N_104.5W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -104.5,
+              20.5
+            ],
+            [
+              -104.0,
+              20.5
+            ],
+            [
+              -104.0,
+              21.0
+            ],
+            [
+              -104.5,
+              21.0
+            ],
+            [
+              -104.5,
+              20.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_20.5N_105.0W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.0,
+              20.5
+            ],
+            [
+              -104.5,
+              20.5
+            ],
+            [
+              -104.5,
+              21.0
+            ],
+            [
+              -105.0,
+              21.0
+            ],
+            [
+              -105.0,
+              20.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_20.5N_106.0W",
+        "total": 1,
+        "ambiental": 1,
+        "academico": 0,
+        "total_dedup": 1,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 1,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Nayarit"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -106.0,
+              20.5
+            ],
+            [
+              -105.5,
+              20.5
+            ],
+            [
+              -105.5,
+              21.0
+            ],
+            [
+              -106.0,
+              21.0
+            ],
+            [
+              -106.0,
+              20.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_21.0N_103.5W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Aguascalientes"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -103.5,
+              21.0
+            ],
+            [
+              -103.0,
+              21.0
+            ],
+            [
+              -103.0,
+              21.5
+            ],
+            [
+              -103.5,
+              21.5
+            ],
+            [
+              -103.5,
+              21.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_21.0N_104.5W",
+        "total": 1,
+        "ambiental": 1,
+        "academico": 0,
+        "total_dedup": 1,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 1,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Nayarit"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -104.5,
+              21.0
+            ],
+            [
+              -104.0,
+              21.0
+            ],
+            [
+              -104.0,
+              21.5
+            ],
+            [
+              -104.5,
+              21.5
+            ],
+            [
+              -104.5,
+              21.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_21.0N_105.5W",
+        "total": 1,
+        "ambiental": 1,
+        "academico": 0,
+        "total_dedup": 1,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 1,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Nayarit"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.5,
+              21.0
+            ],
+            [
+              -105.0,
+              21.0
+            ],
+            [
+              -105.0,
+              21.5
+            ],
+            [
+              -105.5,
+              21.5
+            ],
+            [
+              -105.5,
+              21.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_21.0N_106.5W",
+        "total": 1,
+        "ambiental": 1,
+        "academico": 0,
+        "total_dedup": 1,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 1,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Nayarit"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -106.5,
+              21.0
+            ],
+            [
+              -106.0,
+              21.0
+            ],
+            [
+              -106.0,
+              21.5
+            ],
+            [
+              -106.5,
+              21.5
+            ],
+            [
+              -106.5,
+              21.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_21.5N_087.5W",
+        "total": 1,
+        "ambiental": 1,
+        "academico": 0,
+        "total_dedup": 1,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 1,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Quintana Roo"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.5,
+              21.5
+            ],
+            [
+              -87.0,
+              21.5
+            ],
+            [
+              -87.0,
+              22.0
+            ],
+            [
+              -87.5,
+              22.0
+            ],
+            [
+              -87.5,
+              21.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_21.5N_102.5W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 1,
+        "verano_cientifico": 0,
+        "estados": "Aguascalientes"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -102.5,
+              21.5
+            ],
+            [
+              -102.0,
+              21.5
+            ],
+            [
+              -102.0,
+              22.0
+            ],
+            [
+              -102.5,
+              22.0
+            ],
+            [
+              -102.5,
+              21.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_21.5N_103.0W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Aguascalientes"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -103.0,
+              21.5
+            ],
+            [
+              -102.5,
+              21.5
+            ],
+            [
+              -102.5,
+              22.0
+            ],
+            [
+              -103.0,
+              22.0
+            ],
+            [
+              -103.0,
+              21.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_21.5N_105.5W",
+        "total": 1,
+        "ambiental": 1,
+        "academico": 0,
+        "total_dedup": 1,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 1,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Nayarit"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.5,
+              21.5
+            ],
+            [
+              -105.0,
+              21.5
+            ],
+            [
+              -105.0,
+              22.0
+            ],
+            [
+              -105.5,
+              22.0
+            ],
+            [
+              -105.5,
+              21.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_22.0N_101.0W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 1,
+        "verano_cientifico": 0,
+        "estados": "San Luis Potosí"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -101.0,
+              22.0
+            ],
+            [
+              -100.5,
+              22.0
+            ],
+            [
+              -100.5,
+              22.5
+            ],
+            [
+              -101.0,
+              22.5
+            ],
+            [
+              -101.0,
+              22.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_22.0N_103.5W",
+        "total": 1,
+        "ambiental": 1,
+        "academico": 0,
+        "total_dedup": 1,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 1,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -103.5,
+              22.0
+            ],
+            [
+              -103.0,
+              22.0
+            ],
+            [
+              -103.0,
+              22.5
+            ],
+            [
+              -103.5,
+              22.5
+            ],
+            [
+              -103.5,
+              22.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_22.0N_104.0W",
+        "total": 1,
+        "ambiental": 1,
+        "academico": 0,
+        "total_dedup": 1,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 1,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Jalisco"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -104.0,
+              22.0
+            ],
+            [
+              -103.5,
+              22.0
+            ],
+            [
+              -103.5,
+              22.5
+            ],
+            [
+              -104.0,
+              22.5
+            ],
+            [
+              -104.0,
+              22.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_22.5N_105.5W",
+        "total": 1,
+        "ambiental": 1,
+        "academico": 0,
+        "total_dedup": 1,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 1,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Nayarit"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.5,
+              22.5
+            ],
+            [
+              -105.0,
+              22.5
+            ],
+            [
+              -105.0,
+              23.0
+            ],
+            [
+              -105.5,
+              23.0
+            ],
+            [
+              -105.5,
+              22.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_23.5N_110.0W",
+        "total": 1,
+        "ambiental": 1,
+        "academico": 0,
+        "total_dedup": 1,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 1,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Baja California Sur"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -110.0,
+              23.5
+            ],
+            [
+              -109.5,
+              23.5
+            ],
+            [
+              -109.5,
+              24.0
+            ],
+            [
+              -110.0,
+              24.0
+            ],
+            [
+              -110.0,
+              23.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_24.0N_105.0W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 1,
+        "verano_cientifico": 0,
+        "estados": "Durango"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.0,
+              24.0
+            ],
+            [
+              -104.5,
+              24.0
+            ],
+            [
+              -104.5,
+              24.5
+            ],
+            [
+              -105.0,
+              24.5
+            ],
+            [
+              -105.0,
+              24.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_24.0N_110.5W",
+        "total": 1,
+        "ambiental": 1,
+        "academico": 0,
+        "total_dedup": 1,
+        "academico_dedup": 0,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Estudios ambientales",
+        "categoria_larga": "Registros de estudios ambientales (Bios y Agro)",
+        "mia_exencion": 1,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Baja California Sur"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -110.5,
+              24.0
+            ],
+            [
+              -110.0,
+              24.0
+            ],
+            [
+              -110.0,
+              24.5
+            ],
+            [
+              -110.5,
+              24.5
+            ],
+            [
+              -110.5,
+              24.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_24.5N_105.0W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Durango"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.0,
+              24.5
+            ],
+            [
+              -104.5,
+              24.5
+            ],
+            [
+              -104.5,
+              25.0
+            ],
+            [
+              -105.0,
+              25.0
+            ],
+            [
+              -105.0,
+              24.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_25.0N_101.5W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 1,
+        "verano_cientifico": 0,
+        "estados": "Coahuila"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -101.5,
+              25.0
+            ],
+            [
+              -101.0,
+              25.0
+            ],
+            [
+              -101.0,
+              25.5
+            ],
+            [
+              -101.5,
+              25.5
+            ],
+            [
+              -101.5,
+              25.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_25.5N_100.5W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 0,
+        "herbarios_lab": 1,
+        "verano_cientifico": 0,
+        "estados": "Nuevo León"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -100.5,
+              25.5
+            ],
+            [
+              -100.0,
+              25.5
+            ],
+            [
+              -100.0,
+              26.0
+            ],
+            [
+              -100.5,
+              26.0
+            ],
+            [
+              -100.5,
+              25.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_25.5N_106.0W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Durango"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -106.0,
+              25.5
+            ],
+            [
+              -105.5,
+              25.5
+            ],
+            [
+              -105.5,
+              26.0
+            ],
+            [
+              -106.0,
+              26.0
+            ],
+            [
+              -106.0,
+              25.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_26.0N_105.5W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Durango"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.5,
+              26.0
+            ],
+            [
+              -105.0,
+              26.0
+            ],
+            [
+              -105.0,
+              26.5
+            ],
+            [
+              -105.5,
+              26.5
+            ],
+            [
+              -105.5,
+              26.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_27.5N_108.0W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Chihuahua"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -108.0,
+              27.5
+            ],
+            [
+              -107.5,
+              27.5
+            ],
+            [
+              -107.5,
+              28.0
+            ],
+            [
+              -108.0,
+              28.0
+            ],
+            [
+              -108.0,
+              27.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_28.0N_107.5W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Chihuahua"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -107.5,
+              28.0
+            ],
+            [
+              -107.0,
+              28.0
+            ],
+            [
+              -107.0,
+              28.5
+            ],
+            [
+              -107.5,
+              28.5
+            ],
+            [
+              -107.5,
+              28.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cell_id": "MX_28.0N_109.5W",
+        "total": 1,
+        "ambiental": 0,
+        "academico": 1,
+        "total_dedup": 1,
+        "academico_dedup": 1,
+        "delta_dedup": 0,
+        "clase_frec": "1–2",
+        "clase_frec_dedup": "1–2",
+        "clase_priv": "1–2 (agrupada baja frecuencia)",
+        "baja_frec": true,
+        "categoria": "Actividades académicas",
+        "categoria_larga": "Registros de actividades académicas y de campo (CUCBA)",
+        "mia_exencion": 0,
+        "custf_dtu_etj": 0,
+        "seg_mod_otros": 0,
+        "colecta_botanica": 1,
+        "herbarios_lab": 0,
+        "verano_cientifico": 0,
+        "estados": "Sonora"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -109.5,
+              28.0
+            ],
+            [
+              -109.0,
+              28.0
+            ],
+            [
+              -109.0,
+              28.5
+            ],
+            [
+              -109.5,
+              28.5
+            ],
+            [
+              -109.5,
+              28.0
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

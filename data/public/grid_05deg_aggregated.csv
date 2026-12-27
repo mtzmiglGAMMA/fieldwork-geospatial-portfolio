@@ -1,0 +1,80 @@
+Cell_ID,Lat_Min,Lat_Max,Lon_Min,Lon_Max,Centroid_Lat,Centroid_Lon,Total_Registros_Original,Estudios_Ambientales_BiosAgro,Actividades_Academicas_CUCBA,Total_Registros_Deduplicado,Academico_Deduplicado,Delta_Deduplicacion,Clase_Frecuencia,Clase_Frecuencia_Deduplicada,Clase_Privacidad_BajaFrec,Baja_Frecuencia_n_le_2,Categoria_Dominante,MIA_y_Exenciones,CUSTF_DTU_y_ETJ,Seguimiento_Mod_Otros,Colecta_Botanica,Herbarios_y_Lab,Verano_Cientifico,Estados_Cubiertos
+MX_20.5N_103.5W,20.5,21.0,-103.5,-103.0,20.75,-103.25,44,43,1,44,1,0,16+,16+,16+,False,Mixta,18,3,22,1,0,0,Jalisco
+MX_20.5N_105.5W,20.5,21.0,-105.5,-105.0,20.75,-105.25,21,21,0,21,0,0,16+,16+,16+,False,Estudios ambientales,10,9,2,0,0,0,Jalisco; Nayarit
+MX_20.5N_104.0W,20.5,21.0,-104.0,-103.5,20.75,-103.75,7,4,3,7,3,0,5–7,5–7,5–7,False,Mixta,4,0,0,2,1,0,Jalisco
+MX_19.5N_103.5W,19.5,20.0,-103.5,-103.0,19.75,-103.25,6,6,0,6,0,0,5–7,5–7,5–7,False,Estudios ambientales,0,6,0,0,0,0,Jalisco
+MX_20.0N_103.5W,20.0,20.5,-103.5,-103.0,20.25,-103.25,6,5,1,6,1,0,5–7,5–7,5–7,False,Mixta,4,1,0,1,0,0,Jalisco
+MX_20.0N_104.0W,20.0,20.5,-104.0,-103.5,20.25,-103.75,5,5,0,5,0,0,5–7,5–7,5–7,False,Estudios ambientales,1,3,1,0,0,0,Jalisco
+MX_26.5N_106.5W,26.5,27.0,-106.5,-106.0,26.75,-106.25,5,0,5,2,2,3,5–7,1–2,5–7,False,Actividades académicas,0,0,0,5,0,0,Chihuahua; Durango
+MX_28.0N_109.0W,28.0,28.5,-109.0,-108.5,28.25,-108.75,5,0,5,4,4,1,5–7,3–4,5–7,False,Actividades académicas,0,0,0,5,0,0,Chihuahua; Sonora
+MX_19.0N_105.5W,19.0,19.5,-105.5,-105.0,19.25,-105.25,4,3,1,4,1,0,3–4,3–4,3–4,False,Mixta,1,1,1,0,0,1,Jalisco
+MX_20.0N_105.0W,20.0,20.5,-105.0,-104.5,20.25,-104.75,4,1,3,4,3,0,3–4,3–4,3–4,False,Mixta,1,0,0,3,0,0,Jalisco
+MX_20.5N_102.5W,20.5,21.0,-102.5,-102.0,20.75,-102.25,4,4,0,4,0,0,3–4,3–4,3–4,False,Estudios ambientales,4,0,0,0,0,0,Jalisco
+MX_29.0N_107.0W,29.0,29.5,-107.0,-106.5,29.25,-106.75,4,0,4,2,2,2,3–4,1–2,3–4,False,Actividades académicas,0,0,0,4,0,0,Chihuahua
+MX_19.0N_099.5W,19.0,19.5,-99.5,-99.0,19.25,-99.25,3,1,2,3,2,0,3–4,3–4,3–4,False,Mixta,0,1,0,0,2,0,Ciudad de México; Estado de México
+MX_19.5N_104.0W,19.5,20.0,-104.0,-103.5,19.75,-103.75,3,3,0,3,0,0,3–4,3–4,3–4,False,Estudios ambientales,2,1,0,0,0,0,Jalisco
+MX_21.0N_102.5W,21.0,21.5,-102.5,-102.0,21.25,-102.25,3,3,0,3,0,0,3–4,3–4,3–4,False,Estudios ambientales,3,0,0,0,0,0,Jalisco
+MX_16.0N_094.0W,16.0,16.5,-94.0,-93.5,16.25,-93.75,2,0,2,2,2,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,2,0,0,Chiapas
+MX_19.0N_097.0W,19.0,19.5,-97.0,-96.5,19.25,-96.75,2,1,1,2,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Mixta,1,0,0,1,0,0,Veracruz
+MX_19.0N_099.0W,19.0,19.5,-99.0,-98.5,19.25,-98.75,2,0,2,2,2,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,0,2,0,Estado de México
+MX_19.0N_105.0W,19.0,19.5,-105.0,-104.5,19.25,-104.75,2,2,0,2,0,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Estudios ambientales,2,0,0,0,0,0,Jalisco
+MX_19.5N_099.5W,19.5,20.0,-99.5,-99.0,19.75,-99.25,2,0,2,2,2,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,0,2,0,Ciudad de México; Estado de México
+MX_19.5N_101.5W,19.5,20.0,-101.5,-101.0,19.75,-101.25,2,0,2,2,2,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,2,0,0,Michoacán
+MX_19.5N_104.5W,19.5,20.0,-104.5,-104.0,19.75,-104.25,2,0,2,2,2,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,0,1,1,Jalisco
+MX_19.5N_105.5W,19.5,20.0,-105.5,-105.0,19.75,-105.25,2,2,0,2,0,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Estudios ambientales,0,1,1,0,0,0,Jalisco
+MX_20.0N_104.5W,20.0,20.5,-104.5,-104.0,20.25,-104.25,2,0,2,2,2,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,2,0,0,Jalisco
+MX_20.0N_105.5W,20.0,20.5,-105.5,-105.0,20.25,-105.25,2,1,1,2,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Mixta,0,1,0,1,0,0,Jalisco
+MX_20.0N_106.0W,20.0,20.5,-106.0,-105.5,20.25,-105.75,2,2,0,2,0,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Estudios ambientales,1,1,0,0,0,0,Jalisco
+MX_23.5N_105.5W,23.5,24.0,-105.5,-105.0,23.75,-105.25,2,0,2,2,2,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,2,0,0,Durango
+MX_23.5N_106.0W,23.5,24.0,-106.0,-105.5,23.75,-105.75,2,0,2,1,1,1,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,2,0,0,Durango
+MX_27.0N_108.0W,27.0,27.5,-108.0,-107.5,27.25,-107.75,2,0,2,1,1,1,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,2,0,0,Chihuahua
+MX_28.0N_108.5W,28.0,28.5,-108.5,-108.0,28.25,-108.25,2,0,2,2,2,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,2,0,0,Chihuahua
+MX_15.0N_092.5W,15.0,15.5,-92.5,-92.0,15.25,-92.25,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Chiapas
+MX_15.5N_097.0W,15.5,16.0,-97.0,-96.5,15.75,-96.75,1,1,0,1,0,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Estudios ambientales,0,1,0,0,0,0,Oaxaca
+MX_16.5N_093.0W,16.5,17.0,-93.0,-92.5,16.75,-92.75,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Chiapas
+MX_16.5N_094.0W,16.5,17.0,-94.0,-93.5,16.75,-93.75,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Chiapas
+MX_17.0N_097.5W,17.0,17.5,-97.5,-97.0,17.25,-97.25,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Oaxaca
+MX_18.0N_097.5W,18.0,18.5,-97.5,-97.0,18.25,-97.25,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Oaxaca
+MX_18.5N_095.5W,18.5,19.0,-95.5,-95.0,18.75,-95.25,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Veracruz
+MX_18.5N_098.5W,18.5,19.0,-98.5,-98.0,18.75,-98.25,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,0,1,0,Puebla
+MX_18.5N_100.5W,18.5,19.0,-100.5,-100.0,18.75,-100.25,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Estado de México
+MX_19.0N_097.5W,19.0,19.5,-97.5,-97.0,19.25,-97.25,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Veracruz
+MX_19.0N_100.5W,19.0,19.5,-100.5,-100.0,19.25,-100.25,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Estado de México
+MX_19.0N_103.5W,19.0,19.5,-103.5,-103.0,19.25,-103.25,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Jalisco
+MX_19.0N_104.0W,19.0,19.5,-104.0,-103.5,19.25,-103.75,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Colima
+MX_19.5N_097.0W,19.5,20.0,-97.0,-96.5,19.75,-96.75,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,0,1,0,Veracruz
+MX_19.5N_101.0W,19.5,20.0,-101.0,-100.5,19.75,-100.75,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Michoacán
+MX_19.5N_102.0W,19.5,20.0,-102.0,-101.5,19.75,-101.75,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,0,1,0,Michoacán
+MX_20.0N_099.0W,20.0,20.5,-99.0,-98.5,20.25,-98.75,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Hidalgo
+MX_20.5N_087.5W,20.5,21.0,-87.5,-87.0,20.75,-87.25,1,1,0,1,0,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Estudios ambientales,0,0,1,0,0,0,Quintana Roo
+MX_20.5N_099.0W,20.5,21.0,-99.0,-98.5,20.75,-98.75,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Hidalgo
+MX_20.5N_099.5W,20.5,21.0,-99.5,-99.0,20.75,-99.25,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Querétaro
+MX_20.5N_100.5W,20.5,21.0,-100.5,-100.0,20.75,-100.25,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,0,1,0,Querétaro
+MX_20.5N_101.5W,20.5,21.0,-101.5,-101.0,20.75,-101.25,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,0,1,0,Guanajuato
+MX_20.5N_103.0W,20.5,21.0,-103.0,-102.5,20.75,-102.75,1,1,0,1,0,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Estudios ambientales,1,0,0,0,0,0,Jalisco
+MX_20.5N_104.5W,20.5,21.0,-104.5,-104.0,20.75,-104.25,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Jalisco
+MX_20.5N_105.0W,20.5,21.0,-105.0,-104.5,20.75,-104.75,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Jalisco
+MX_20.5N_106.0W,20.5,21.0,-106.0,-105.5,20.75,-105.75,1,1,0,1,0,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Estudios ambientales,0,1,0,0,0,0,Nayarit
+MX_21.0N_103.5W,21.0,21.5,-103.5,-103.0,21.25,-103.25,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Aguascalientes
+MX_21.0N_104.5W,21.0,21.5,-104.5,-104.0,21.25,-104.25,1,1,0,1,0,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Estudios ambientales,1,0,0,0,0,0,Nayarit
+MX_21.0N_105.5W,21.0,21.5,-105.5,-105.0,21.25,-105.25,1,1,0,1,0,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Estudios ambientales,1,0,0,0,0,0,Nayarit
+MX_21.0N_106.5W,21.0,21.5,-106.5,-106.0,21.25,-106.25,1,1,0,1,0,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Estudios ambientales,1,0,0,0,0,0,Nayarit
+MX_21.5N_087.5W,21.5,22.0,-87.5,-87.0,21.75,-87.25,1,1,0,1,0,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Estudios ambientales,1,0,0,0,0,0,Quintana Roo
+MX_21.5N_102.5W,21.5,22.0,-102.5,-102.0,21.75,-102.25,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,0,1,0,Aguascalientes
+MX_21.5N_103.0W,21.5,22.0,-103.0,-102.5,21.75,-102.75,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Aguascalientes
+MX_21.5N_105.5W,21.5,22.0,-105.5,-105.0,21.75,-105.25,1,1,0,1,0,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Estudios ambientales,0,1,0,0,0,0,Nayarit
+MX_22.0N_101.0W,22.0,22.5,-101.0,-100.5,22.25,-100.75,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,0,1,0,San Luis Potosí
+MX_22.0N_103.5W,22.0,22.5,-103.5,-103.0,22.25,-103.25,1,1,0,1,0,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Estudios ambientales,1,0,0,0,0,0,Jalisco
+MX_22.0N_104.0W,22.0,22.5,-104.0,-103.5,22.25,-103.75,1,1,0,1,0,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Estudios ambientales,0,1,0,0,0,0,Jalisco
+MX_22.5N_105.5W,22.5,23.0,-105.5,-105.0,22.75,-105.25,1,1,0,1,0,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Estudios ambientales,1,0,0,0,0,0,Nayarit
+MX_23.5N_110.0W,23.5,24.0,-110.0,-109.5,23.75,-109.75,1,1,0,1,0,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Estudios ambientales,0,1,0,0,0,0,Baja California Sur
+MX_24.0N_105.0W,24.0,24.5,-105.0,-104.5,24.25,-104.75,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,0,1,0,Durango
+MX_24.0N_110.5W,24.0,24.5,-110.5,-110.0,24.25,-110.25,1,1,0,1,0,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Estudios ambientales,1,0,0,0,0,0,Baja California Sur
+MX_24.5N_105.0W,24.5,25.0,-105.0,-104.5,24.75,-104.75,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Durango
+MX_25.0N_101.5W,25.0,25.5,-101.5,-101.0,25.25,-101.25,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,0,1,0,Coahuila
+MX_25.5N_100.5W,25.5,26.0,-100.5,-100.0,25.75,-100.25,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,0,1,0,Nuevo León
+MX_25.5N_106.0W,25.5,26.0,-106.0,-105.5,25.75,-105.75,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Durango
+MX_26.0N_105.5W,26.0,26.5,-105.5,-105.0,26.25,-105.25,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Durango
+MX_27.5N_108.0W,27.5,28.0,-108.0,-107.5,27.75,-107.75,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Chihuahua
+MX_28.0N_107.5W,28.0,28.5,-107.5,-107.0,28.25,-107.25,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Chihuahua
+MX_28.0N_109.5W,28.0,28.5,-109.5,-109.0,28.25,-109.25,1,0,1,1,1,0,1–2,1–2,1–2 (agrupada baja frecuencia),True,Actividades académicas,0,0,0,1,0,0,Sonora

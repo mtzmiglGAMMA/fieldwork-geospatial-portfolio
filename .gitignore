@@ -1,0 +1,41 @@
+# ==============================================================================
+# .gitignore — Privacy & Security Hardening for fieldwork-geospatial-portfolio
+# NEVER commit original spreadsheets, raw coordinates, client names, or secrets.
+# ==============================================================================
+
+# Source workbooks & Office documents (STRICTLY EXCLUDED)
+*.xlsx
+*.xls
+*.xlsm
+*.xlsb
+*.ods
+*.doc
+*.docx
+*.pdf
+data/raw/
+data/private/
+01_DATOS_FUENTE/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# R artifacts
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+*.tmp

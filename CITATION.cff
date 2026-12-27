@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you reference this geospatial portfolio or its reproducible anonymization workflow, please cite it as below."
+title: "Geospatial Portfolio of Academic and Professional Fieldwork in Mexico"
+type: software
+authors:
+  - family-names: "García Martínez"
+    given-names: "Miguel Ángel"
+    orcid: "https://orcid.org/0000-0002-8472-7295"
+version: "2.0.0"
+date-released: "2026-12-27"
+license: MIT
+keywords:
+  - GIS
+  - geospatial-analysis
+  - biodiversity
+  - environmental-impact-assessment
+  - spatial-anonymization
+  - Mexico
+abstract: "Reproducible, privacy-hardened geospatial portfolio aggregating 204 academic and environmental consulting fieldwork records in Mexico into an anonymized 0.5° x 0.5° grid (EPSG:4326 under WGS84 assumption), complete with QA/QC verification, exact-row deduplication sensitivity analysis, static 300 DPI cartography, and an interactive Leaflet web application."

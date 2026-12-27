@@ -1,0 +1,5 @@
+Sheet_Role,Activity_Type,State,Grid_Lat_Min,Grid_Lon_Min,Record_Count,Note
+Bios y Agro (Synthetic),Manifestación de Impacto Ambiental,Jalisco,20.5,-103.5,5,Fictional sample for pipeline testing
+Bios y Agro (Synthetic),Documento Técnico Unificado (CUSTF),Nayarit,21.0,-105.0,3,Fictional sample for pipeline testing
+CUCBA (Synthetic),Colecta botánica,Chihuahua,28.5,-106.5,4,Fictional sample for pipeline testing
+CUCBA (Synthetic),Consulta de herbarios,Ciudad de México,19.0,-99.5,2,Fictional sample for pipeline testing

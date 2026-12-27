@@ -1,0 +1,23 @@
+Estado,Total_Registros_Original,Estudios_Ambientales_BiosAgro,Actividades_Academicas_CUCBA,Total_Registros_Deduplicado,Academico_Deduplicado,Delta_Deduplicacion,Celdas_05deg_Cubiertas,Municipios_Registrados_NoNulos
+Jalisco,115,98,17,115,17,0,23,36
+Nayarit,16,16,0,16,0,0,7,6
+Chihuahua,15,0,15,9,9,6,7,8
+Durango,9,0,9,8,8,1,7,6
+Estado de México,6,1,5,6,5,0,5,5
+Chiapas,5,0,5,5,5,0,4,4
+Sonora,5,0,5,4,4,1,2,1
+Veracruz,5,1,4,5,4,0,4,5
+Michoacán,4,0,4,4,4,0,3,3
+Aguascalientes,3,0,3,3,3,0,3,3
+Ciudad de México,3,0,3,3,3,0,2,3
+Oaxaca,3,1,2,3,2,0,3,3
+Baja California Sur,2,2,0,2,0,0,2,1
+Hidalgo,2,0,2,2,2,0,2,2
+Querétaro,2,0,2,2,2,0,2,2
+Quintana Roo,2,2,0,2,0,0,2,2
+Coahuila,1,0,1,1,1,0,1,1
+Colima,1,0,1,1,1,0,1,1
+Guanajuato,1,0,1,1,1,0,1,1
+Nuevo León,1,0,1,1,1,0,1,1
+Puebla,1,0,1,1,1,0,1,1
+San Luis Potosí,1,0,1,1,1,0,1,1
