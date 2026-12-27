@@ -7,7 +7,7 @@
 ![CRS](https://img.shields.io/badge/CRS-EPSG%3A4326%20(WGS84%20assumption)-475569?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-334155?style=flat-square)
 
-> **English version:** [README_EN.md](README_EN.md) · **Interactive Web Map (GitHub Pages ready):** `docs/index.html`
+> **English version:** [README_EN.md](README_EN.md) · **Interactive Web Map (GitHub Pages):** [https://mtzmiglgamma.github.io/fieldwork-geospatial-portfolio/](https://mtzmiglgamma.github.io/fieldwork-geospatial-portfolio/)
 
 ---
 
@@ -88,7 +88,7 @@ Se aplicaron y documentaron seis reglas de control de calidad únicamente sobre 
 
 La aplicación interactiva se encuentra en [docs/index.html](docs/index.html) y está lista para desplegarse mediante **GitHub Pages** (rama `main`, carpeta `/docs`) o visualizarse localmente en cualquier navegador moderno. Permite alternar entre cobertura por origen, densidad (5 clases), sensibilidad por deduplicación, coroplético estatal y filtros por categoría, e incluye la sección **Methods and Data Quality**.
 
-*URL prevista tras activación autorizada de GitHub Pages:* `https://mtzmiglGAMMA.github.io/fieldwork-geospatial-portfolio/` *(pendiente de publicación remota y autorización expresa del titular).*
+*URL pública publicada en GitHub Pages:* [https://mtzmiglgamma.github.io/fieldwork-geospatial-portfolio/](https://mtzmiglgamma.github.io/fieldwork-geospatial-portfolio/) *(desplegada desde la rama `main`, carpeta `/docs`).*
 
 ## 10. Reproducibilidad
 

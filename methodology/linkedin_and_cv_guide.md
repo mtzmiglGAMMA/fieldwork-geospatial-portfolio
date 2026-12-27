@@ -27,7 +27,8 @@
   * **Nombre:** `Geospatial Portfolio of Academic and Professional Fieldwork in Mexico`
   * **Descripción:** Pegar la versión en español o inglés de 150 palabras según el idioma principal del perfil.
   * **Aptitudes asociadas:** `GIS`, `Spatial Data Analysis`, `Python`, `Cartography`, `Data Quality Control`, `Environmental Impact Assessment`, `Biodiversity`, `Leaflet`.
-  * **Enlace:** Agregar el enlace del repositorio o de GitHub Pages **únicamente después** de autorizar su publicación pública.
+  * **Enlace del repositorio público:** `https://github.com/mtzmiglGAMMA/fieldwork-geospatial-portfolio`
+  * **Enlace del mapa interactivo (GitHub Pages):** `https://mtzmiglgamma.github.io/fieldwork-geospatial-portfolio/`
 * **Sección *Destacado* (Featured):** Subir `figures/map_01_coverage.png` y `figures/map_03_states.png` como vista previa visual ejecutiva.
 
 ### En el CV (Bloque *Proyectos Técnicos / Portafolio Geoespacial*)

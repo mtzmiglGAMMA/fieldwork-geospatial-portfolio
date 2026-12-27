@@ -7,7 +7,7 @@
 ![CRS](https://img.shields.io/badge/CRS-EPSG%3A4326%20(WGS84%20assumption)-475569?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-334155?style=flat-square)
 
-> **Versión en español:** [README.md](README.md) · **Interactive Web Map (GitHub Pages ready):** `docs/index.html`
+> **Versión en español:** [README.md](README.md) · **Live Interactive Web Map (GitHub Pages):** [https://mtzmiglgamma.github.io/fieldwork-geospatial-portfolio/](https://mtzmiglgamma.github.io/fieldwork-geospatial-portfolio/)
 
 ---
 
@@ -79,7 +79,7 @@ Six documented QA/QC rules are applied strictly to derived data ([methodology/da
 
 Open [docs/index.html](docs/index.html) locally in any modern browser or serve it via **GitHub Pages** (`main` branch, `/docs` folder). Users can toggle coverage, density, deduplication sensitivity, and state choropleth layers, filter by category, inspect aggregated cell totals, and review the **Methods and Data Quality** section.
 
-*Planned GitHub Pages URL upon explicit owner approval:* `https://mtzmiglGAMMA.github.io/fieldwork-geospatial-portfolio/`
+*Live GitHub Pages URL:* [https://mtzmiglgamma.github.io/fieldwork-geospatial-portfolio/](https://mtzmiglgamma.github.io/fieldwork-geospatial-portfolio/) *(deployed from `main` branch, `/docs` folder).*
 
 ## 10. Reproducibility
 
